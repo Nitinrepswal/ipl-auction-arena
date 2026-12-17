@@ -270,4 +270,109 @@ describe('Phase 6 Screens & Backend Integration', () => {
       })
     );
   });
+
+  it('syncs latest snapshot automatically when human bid fails due to stale price conflict', async () => {
+    const futureIso = new Date(Date.now() + 20000).toISOString();
+    const baseSnap = {
+      auction: {
+        _id: 'auc_sync_1',
+        format: 'MEGA',
+        difficulty: 'MEDIUM',
+        status: 'IN_PROGRESS',
+        currentSet: 'MARQUEE',
+        roundNumber: 1,
+        userFranchiseId: 'f_csk',
+        config: { maxSquadSize: 25, minSquadSize: 18, maxOverseas: 8, minSlotReservePrice: 2_000_000 },
+        currentLot: {
+          lotNumber: 1,
+          currentBid: 20_000_000,
+          highestBidderFranchiseId: null,
+          passedFranchiseIds: [],
+          pendingRtm: { active: false },
+          expiresAt: futureIso,
+        },
+      },
+      currentPlayer: {
+        auctionPlayerId: 'ap1',
+        basePrice: 20_000_000,
+        setName: 'MARQUEE',
+        player: {
+          name: 'Virat Kohli',
+          country: 'India',
+          role: 'BATTER',
+          battingStyle: 'RIGHT_HANDED',
+          bowlingStyle: 'RIGHT_ARM_MEDIUM',
+          isOverseas: false,
+          ratings: { batting: 96, bowling: 28, fielding: 91, overall: 95 },
+          verification: { status: 'VERIFIED' },
+        },
+      },
+      nextBidAmount: 20_000_000,
+      squads: [
+        {
+          franchiseCode: 'CSK',
+          isUserControlled: true,
+          remainingPurse: 1_200_000_000,
+          squadSize: 0,
+          overseasCount: 0,
+          franchiseId: { _id: 'f_csk', code: 'CSK', name: 'Chennai Super Kings', logoUrl: '/crests/csk.svg' },
+        },
+      ],
+      setsSummary: [{ setName: 'MARQUEE' }],
+      recentBids: [],
+      upcomingPlayers: [],
+      progressCounts: { SOLD: 0, UNSOLD: 0, UPCOMING: 39 },
+    };
+
+    const updatedSnap = {
+      ...baseSnap,
+      nextBidAmount: 22_000_000,
+      auction: {
+        ...baseSnap.auction,
+        currentLot: {
+          ...baseSnap.auction.currentLot,
+          currentBid: 20_000_000,
+          highestBidderFranchiseId: 'f_mi',
+        },
+      },
+    };
+
+    let sawBidAttempt = false;
+    vi.spyOn(globalThis, 'fetch').mockImplementation((url) => {
+      if (String(url).includes('/bid')) {
+        sawBidAttempt = true;
+        return Promise.resolve({
+          ok: false,
+          status: 400,
+          json: () =>
+            Promise.resolve({
+              success: false,
+              error: { code: 'INVALID_BID_STEP', message: 'Bid must match ₹2.20 Cr' },
+            }),
+        });
+      }
+      return Promise.resolve({
+        ok: true,
+        json: () => Promise.resolve({ success: true, data: sawBidAttempt ? updatedSnap : baseSnap }),
+      });
+    });
+
+    render(
+      <MemoryRouter initialEntries={['/auctions/auc_sync_1/room']}>
+        <Routes>
+          <Route path="/auctions/:id/room" element={<AuctionRoomPage />} />
+        </Routes>
+      </MemoryRouter>
+    );
+
+    await waitFor(() => {
+      expect(screen.getByRole('button', { name: /Bid ₹2 Cr/i })).toBeInTheDocument();
+    });
+
+    fireEvent.click(screen.getByRole('button', { name: /Bid ₹2 Cr/i }));
+
+    await waitFor(() => {
+      expect(screen.getByRole('button', { name: /Bid ₹2\.2 Cr/i })).toBeInTheDocument();
+    });
+  });
 });

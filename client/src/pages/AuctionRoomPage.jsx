@@ -54,6 +54,24 @@ function formatClock(seconds) {
   return `00:${mins}:${secs}`;
 }
 
+function getIdStr(val) {
+  if (!val) return '';
+  if (typeof val === 'object') return String(val._id || val.id || '');
+  return String(val);
+}
+
+const STALE_BID_ERROR_CODES = new Set([
+  'CONCURRENT_BID_CONFLICT',
+  'INVALID_BID_STEP',
+  'BID_BELOW_INCREMENT',
+  'INVALID_BID_AMOUNT',
+  'LOT_EXPIRED',
+  'AUCTION_NOT_IN_PROGRESS',
+  'ALREADY_HIGHEST_BIDDER',
+  'FRANCHISE_PASSED',
+  'RTM_DECISION_PENDING',
+]);
+
 export function AuctionRoomPage() {
   const { id: auctionId } = useParams();
 
@@ -84,6 +102,8 @@ export function AuctionRoomPage() {
   const resolvedLotRef = useRef(-1);
   const prevStateRef = useRef({ bidCount: 0, status: null, lotNumber: 0 });
   const lastUrgentTickRef = useRef(-1);
+  const snapshotRef = useRef(snapshot);
+  snapshotRef.current = snapshot;
 
   const loadSnapshot = useCallback(async () => {
     setError(null);
@@ -171,48 +191,58 @@ export function AuctionRoomPage() {
   }, [snapshot?.auction]);
 
   useEffect(() => {
-    const auc = snapshot?.auction;
-    if (!auc || auc.status !== 'IN_PROGRESS') return undefined;
+    const status = snapshot?.auction?.status;
+    if (status !== 'IN_PROGRESS') return undefined;
 
     const interval = window.setInterval(async () => {
       if (tickInFlight.current) return;
+      const auc = snapshotRef.current?.auction;
+      if (!auc || auc.status !== 'IN_PROGRESS') return;
+
       const pendingRtm = auc.currentLot?.pendingRtm;
-      const userIdStr = String(auc.userFranchiseId);
+      const userIdStr = getIdStr(auc.userFranchiseId);
       const rtmActorId =
         pendingRtm?.stage === 'COUNTER_RAISE'
           ? pendingRtm?.winningFranchiseId
           : pendingRtm?.eligibleFranchiseId;
-      if (pendingRtm?.active && String(rtmActorId) === userIdStr) {
+      if (pendingRtm?.active && getIdStr(rtmActorId) === userIdStr) {
         return;
       }
 
       tickInFlight.current = true;
+      const lotNum = auc.currentLot?.lotNumber || 0;
+      let attemptedResolve = false;
       try {
-        const lotNum = auc.currentLot?.lotNumber || 0;
         const expiresMs = auc.currentLot?.expiresAt ? new Date(auc.currentLot.expiresAt).getTime() : Infinity;
         if (Date.now() >= expiresMs && !pendingRtm?.active) {
           if (resolvedLotRef.current !== lotNum) {
+            attemptedResolve = true;
             resolvedLotRef.current = lotNum;
             const res = await api.resolveLot(auctionId);
-            setSnapshot(res.data);
-            setActionError('');
+            if (res?.data?.auction) {
+              setSnapshot(res.data);
+              setActionError('');
+            }
           }
         } else if (resolvedLotRef.current !== lotNum) {
           const res = await api.tickAuction(auctionId);
-          if (res.data?.snapshot) {
-            setSnapshot(res.data.snapshot);
+          const nextSnap = res?.data?.snapshot || (res?.data?.auction ? res.data : null);
+          if (nextSnap?.auction) {
+            setSnapshot(nextSnap);
             setActionError('');
           }
         }
       } catch {
-        // Transient tick errors do not disrupt authoritative state
+        if (attemptedResolve && resolvedLotRef.current === lotNum) {
+          resolvedLotRef.current = -1;
+        }
       } finally {
         tickInFlight.current = false;
       }
     }, 1500);
 
     return () => window.clearInterval(interval);
-  }, [auctionId, snapshot?.auction]);
+  }, [auctionId, snapshot?.auction?.status]);
 
   useEffect(() => {
     const auc = snapshot?.auction;
@@ -265,12 +295,12 @@ export function AuctionRoomPage() {
   );
 
   const highestBidderSquad = useMemo(() => {
-    const highId = snapshot?.auction?.currentLot?.highestBidderFranchiseId;
+    const highId = getIdStr(snapshot?.auction?.currentLot?.highestBidderFranchiseId);
     if (!highId) return null;
-    return (snapshot?.squads || []).find((s) => String(s.franchiseId?._id) === String(highId)) || null;
+    return (snapshot?.squads || []).find((s) => getIdStr(s.franchiseId) === highId) || null;
   }, [snapshot]);
 
-  const runAction = async (fn, { isHumanBid = false } = {}) => {
+  const runAction = useCallback(async (fn, { isHumanBid = false } = {}) => {
     setBusyAction(true);
     setActionError('');
     try {
@@ -286,10 +316,20 @@ export function AuctionRoomPage() {
       }
     } catch (err) {
       setActionError(err.message);
+      if (isHumanBid && STALE_BID_ERROR_CODES.has(err?.code)) {
+        try {
+          const latest = await api.getAuction(auctionId);
+          if (latest?.data?.auction) {
+            setSnapshot(latest.data);
+          }
+        } catch {
+          // Keep original action error
+        }
+      }
     } finally {
       setBusyAction(false);
     }
-  };
+  }, [auctionId]);
 
   const toggleMute = () => {
     setMuted((prev) => {
@@ -334,40 +374,39 @@ export function AuctionRoomPage() {
       const auc = snapshot?.auction;
       if (!auc || auc.status !== 'IN_PROGRESS' || auc.currentLot?.pendingRtm?.active) return;
 
-      const uId = String(auc.userFranchiseId);
+      const uId = getIdStr(auc.userFranchiseId);
       const isHighest =
-        auc.currentLot?.highestBidderFranchiseId && String(auc.currentLot.highestBidderFranchiseId) === uId;
-      const hasPassed = (auc.currentLot?.passedFranchiseIds || []).some((id) => String(id) === uId);
+        auc.currentLot?.highestBidderFranchiseId && getIdStr(auc.currentLot.highestBidderFranchiseId) === uId;
+      const hasPassed = (auc.currentLot?.passedFranchiseIds || []).some((id) => getIdStr(id) === uId);
       const nextAmt = snapshot?.nextBidAmount;
+      const maxSq = auc.config?.maxSquadSize ?? 25;
+      const minSq = auc.config?.minSquadSize ?? 18;
+      const maxOs = auc.config?.maxOverseas ?? 8;
+      const minReserve = auc.config?.minSlotReservePrice ?? 2_000_000;
+      const curSize = userSquad?.squadSize ?? 0;
+      const reqReserve = curSize + 1 >= minSq ? 0 : (minSq - (curSize + 1)) * minReserve;
+      const isOverseasBlocked = Boolean(snapshot?.currentPlayer?.player?.isOverseas) && (userSquad?.overseasCount ?? 0) >= maxOs;
+      const eligibleToBid =
+        !isHighest &&
+        !hasPassed &&
+        nextAmt !== null &&
+        curSize < maxSq &&
+        !isOverseasBlocked &&
+        (userSquad?.remainingPurse ?? 0) - nextAmt >= reqReserve;
+
       const key = e.key.toLowerCase();
 
-      if ((key === 'b' || e.code === 'Space') && !isHighest && !hasPassed && nextAmt !== null && (userSquad?.remainingPurse ?? 0) >= nextAmt) {
+      if ((key === 'b' || e.code === 'Space') && eligibleToBid) {
         e.preventDefault();
-        setBusyAction(true);
-        api
-          .placeBid(auctionId, nextAmt)
-          .then((res) => {
-            if (res?.data?.auction) setSnapshot(res.data);
-            setBidPulse(true);
-            window.setTimeout(() => setBidPulse(false), 650);
-          })
-          .catch((err) => setActionError(err.message))
-          .finally(() => setBusyAction(false));
+        runAction(() => api.placeBid(auctionId, nextAmt), { isHumanBid: true });
       } else if (key === 'p' && !isHighest && !hasPassed) {
         e.preventDefault();
-        setBusyAction(true);
-        api
-          .passLot(auctionId)
-          .then((res) => {
-            if (res?.data?.auction) setSnapshot(res.data);
-          })
-          .catch((err) => setActionError(err.message))
-          .finally(() => setBusyAction(false));
+        runAction(() => api.passLot(auctionId));
       }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [auctionId, busyAction, profilePlayer, snapshot, userSquad]);
+  }, [auctionId, busyAction, profilePlayer, runAction, snapshot, userSquad]);
 
   if (loading) {
     return (
@@ -398,21 +437,38 @@ export function AuctionRoomPage() {
     progressCounts,
   } = snapshot;
 
-  const userIdStr = String(auction.userFranchiseId);
+  const userIdStr = getIdStr(auction.userFranchiseId) || getIdStr(userSquad?.franchiseId);
   const currentLot = auction.currentLot || {};
   const userIsHighest =
-    currentLot.highestBidderFranchiseId && String(currentLot.highestBidderFranchiseId) === userIdStr;
-  const userPassed = (currentLot.passedFranchiseIds || []).some((id) => String(id) === userIdStr);
+    currentLot.highestBidderFranchiseId && getIdStr(currentLot.highestBidderFranchiseId) === userIdStr;
+  const userPassed = (currentLot.passedFranchiseIds || []).some((id) => getIdStr(id) === userIdStr);
   const pendingRtm = currentLot.pendingRtm;
   const rtmStage = pendingRtm?.stage || 'RTM_CLAIM';
   const userOwnsRtm =
     pendingRtm?.active &&
     rtmStage !== 'COUNTER_RAISE' &&
-    String(pendingRtm.eligibleFranchiseId) === userIdStr;
+    getIdStr(pendingRtm.eligibleFranchiseId) === userIdStr;
   const userMustCounterRaise =
     pendingRtm?.active &&
     rtmStage === 'COUNTER_RAISE' &&
-    String(pendingRtm.winningFranchiseId) === userIdStr;
+    getIdStr(pendingRtm.winningFranchiseId) === userIdStr;
+
+  const maxSquadSize = auction.config?.maxSquadSize ?? 25;
+  const minSquadSize = auction.config?.minSquadSize ?? 18;
+  const maxOverseas = auction.config?.maxOverseas ?? 8;
+  const minSlotReserve = auction.config?.minSlotReservePrice ?? 2_000_000;
+  const currentSquadSize = userSquad?.squadSize ?? 0;
+  const requiredReserve =
+    currentSquadSize + 1 >= minSquadSize ? 0 : (minSquadSize - (currentSquadSize + 1)) * minSlotReserve;
+  const squadFull = currentSquadSize >= maxSquadSize;
+  const overseasBlocked =
+    Boolean(currentPlayer?.player?.isOverseas) && (userSquad?.overseasCount ?? 0) >= maxOverseas;
+  const insufficientPurse =
+    nextBidAmount !== null && (userSquad?.remainingPurse ?? 0) < nextBidAmount;
+  const reserveBlocked =
+    nextBidAmount !== null &&
+    !insufficientPurse &&
+    (userSquad?.remainingPurse ?? 0) - nextBidAmount < requiredReserve;
 
   const canBid =
     auction.status === 'IN_PROGRESS' &&
@@ -420,7 +476,26 @@ export function AuctionRoomPage() {
     !userIsHighest &&
     !userPassed &&
     nextBidAmount !== null &&
-    (userSquad?.remainingPurse ?? 0) >= nextBidAmount;
+    !squadFull &&
+    !overseasBlocked &&
+    !insufficientPurse &&
+    !reserveBlocked;
+
+  const bidButtonLabel = userIsHighest
+    ? 'You Hold Highest Bid'
+    : userPassed
+      ? 'Passed on Current Lot'
+      : auction.status === 'PAUSED'
+        ? 'Auction Paused'
+        : squadFull
+          ? 'Squad Full'
+          : overseasBlocked
+            ? 'Overseas Limit Reached'
+            : insufficientPurse
+              ? 'Insufficient Purse'
+              : reserveBlocked
+                ? `Reserve Required (${formatINR(requiredReserve)})`
+                : `Bid ${formatINR(nextBidAmount || 0)} [B]`;
 
   const lotDuration = auction.config?.lotDurationSeconds || 25;
   const urgencyPct = Math.min(100, Math.max(0, (secondsLeft / lotDuration) * 100));
@@ -436,7 +511,7 @@ export function AuctionRoomPage() {
       }`}
     >
       {/* Compact Game Telemetry Top Bar */}
-      <header className="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 bg-[#070D1D]/95 px-4 py-2 backdrop-blur-md">
+      <header className="shrink-0 flex flex-wrap items-center justify-between gap-2 border-b border-white/10 bg-[#070D1D]/95 px-4 py-2 backdrop-blur-md">
         <div className="flex flex-wrap items-center gap-2">
           <Link
             to="/"
@@ -563,7 +638,7 @@ export function AuctionRoomPage() {
 
       {/* Urgency Strip */}
       {['IN_PROGRESS', 'PAUSED'].includes(auction.status) && (
-        <div className="h-1 w-full bg-slate-900">
+        <div className="h-1 w-full shrink-0 bg-slate-900">
           <div
             className={`h-full transition-all duration-300 ${
               isUrgent ? 'bg-rose-500' : 'bg-gradient-to-r from-blue-500 to-amber-400'
@@ -576,7 +651,7 @@ export function AuctionRoomPage() {
       {actionError && (
         <div
           role="alert"
-          className="mx-4 mt-2 rounded-lg border border-rose-500/40 bg-rose-950/70 px-4 py-2 text-xs font-semibold text-rose-200"
+          className="mx-4 mt-2 shrink-0 rounded-lg border border-rose-500/40 bg-rose-950/70 px-4 py-2 text-xs font-semibold text-rose-200"
         >
           {actionError}
         </div>
@@ -735,7 +810,7 @@ export function AuctionRoomPage() {
       {isLiveHall && (
         <div className="relative flex flex-1 min-h-0 flex-col justify-between overflow-hidden">
           {/* Top Broadcast Camera Switcher & 10-Team Purse Ribbon over 3D Arena */}
-          <div className="pointer-events-none relative z-20 flex flex-col gap-1.5 border-b border-white/10 bg-[#050A17]/80 px-3 py-2 backdrop-blur-md sm:px-5">
+          <div className="pointer-events-none relative z-20 shrink-0 flex flex-col gap-1.5 border-b border-white/10 bg-[#050A17]/80 px-3 py-2 backdrop-blur-md sm:px-5">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="pointer-events-auto flex flex-wrap items-center gap-1" role="group" aria-label="Broadcast camera presets">
                 <span className="mr-1 inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-widest text-amber-300">
@@ -766,12 +841,12 @@ export function AuctionRoomPage() {
             {/* Compact 10-Franchise Live Purse Scorebug */}
             <div className="pointer-events-auto grid grid-cols-5 gap-1 lg:grid-cols-10" aria-label="Live franchise purses strip">
               {squads.map((sq) => {
-                const fId = String(sq.franchiseId?._id || sq.franchiseCode);
+                const fId = getIdStr(sq.franchiseId) || sq.franchiseCode;
                 const isHighest =
                   currentLot.highestBidderFranchiseId &&
-                  String(currentLot.highestBidderFranchiseId) === fId;
+                  getIdStr(currentLot.highestBidderFranchiseId) === fId;
                 const isPassed = (currentLot.passedFranchiseIds || []).some(
-                  (id) => String(id) === fId
+                  (id) => getIdStr(id) === fId
                 );
                 const asset = resolveFranchiseAsset(sq.franchiseId, sq.franchiseCode);
                 return (
@@ -800,7 +875,11 @@ export function AuctionRoomPage() {
           </div>
 
           {/* 3D Venue Canvas (with graceful WebGL fallback to 2D Stage) */}
-          <div className="relative flex-1 min-h-[420px] w-full">
+          <div
+            className={`relative flex-1 min-h-[260px] lg:min-h-0 w-full ${
+              webglReady ? 'overflow-hidden' : 'overflow-y-auto'
+            }`}
+          >
             <AuctionHall3D
               auction={auction}
               currentPlayer={currentPlayer}
@@ -882,7 +961,7 @@ export function AuctionRoomPage() {
 
           {/* Bottom Floating Franchise Bidding Console (STRICTLY BID / PASS / RTM ONLY) */}
           <div
-            className={`border-t bg-[#070D1D]/95 px-4 py-3 backdrop-blur-md transition sm:px-6 ${
+            className={`relative z-20 shrink-0 border-t bg-[#070D1D]/95 px-4 py-3 backdrop-blur-md transition sm:px-6 ${
               bidPulse ? 'border-amber-400 shadow-[0_-6px_32px_rgba(251,191,36,0.28)]' : 'border-white/15'
             }`}
           >
@@ -1004,11 +1083,7 @@ export function AuctionRoomPage() {
                       onClick={() => runAction(() => api.placeBid(auctionId, nextBidAmount), { isHumanBid: true })}
                       className="col-span-8 rounded-xl bg-gradient-to-r from-blue-600 via-blue-500 to-indigo-600 py-3.5 font-display text-xl font-extrabold uppercase tracking-wider text-white shadow-[0_10px_28px_-8px_rgba(37,99,235,0.65)] transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-40 sm:text-2xl"
                     >
-                      {userIsHighest
-                        ? 'You Hold Highest Bid'
-                        : userPassed
-                          ? 'Passed on Current Lot'
-                          : `Bid ${formatINR(nextBidAmount || 0)} [B]`}
+                      {bidButtonLabel}
                     </button>
 
                     <button

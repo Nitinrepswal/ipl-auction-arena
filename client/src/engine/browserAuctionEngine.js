@@ -436,11 +436,32 @@ function buildSnapshot(seed, state) {
 
   const upcomingDocs = auctionPlayers
     .filter((ap) => ap.status === 'UPCOMING')
-    .sort((a, b) => a.setOrder - b.setOrder || a.lotOrder - b.lotOrder)
+    .sort(
+      (a, b) =>
+        a.setOrder - b.setOrder ||
+        (a.listSrNo ?? 9999) - (b.listSrNo ?? 9999) ||
+        (b.overallRating || 0) - (a.overallRating || 0) ||
+        a.lotOrder - b.lotOrder
+    )
     .slice(0, 8)
     .map((ap) => ({
-      ...ap,
-      playerId: seed.playerById.get(String(ap.playerId)) || null,
+      auctionPlayerId: ap._id,
+      setName: ap.setName,
+      basePrice: ap.basePrice,
+      overallRating: ap.overallRating,
+      player: seed.playerById.get(String(ap.playerId)) || null,
+    }));
+
+  const unsoldDocs = auctionPlayers
+    .filter((ap) => ap.status === 'UNSOLD')
+    .slice(-12)
+    .reverse()
+    .map((ap) => ({
+      auctionPlayerId: ap._id,
+      setName: ap.setName,
+      basePrice: ap.basePrice,
+      overallRating: ap.overallRating,
+      player: seed.playerById.get(String(ap.playerId)) || null,
     }));
 
   const progressCounts = { UPCOMING: 0, ON_BLOCK: 0, SOLD: 0, UNSOLD: 0, RETAINED: 0 };
@@ -467,30 +488,41 @@ function buildSnapshot(seed, state) {
   const hydratedSquads = squads.map((sq) => ({
     ...sq,
     franchiseId: seed.franById.get(String(sq.franchiseId)) || seed.franByCode.get(sq.franchiseCode),
+    vacancies: {
+      toMinSquad: Math.max(0, (auction.config?.minSquadSize || 18) - sq.squadSize),
+      toMaxSquad: Math.max(0, (auction.config?.maxSquadSize || 25) - sq.squadSize),
+      overseasRemaining: Math.max(0, (auction.config?.maxOverseas || 8) - sq.overseasCount),
+    },
   }));
 
-  const nextBidAmount = onBlock ? getNextRequiredBid(auction, onBlock) : null;
+  const nextBidAmount =
+    onBlock && auction.status === 'IN_PROGRESS' && !auction.currentLot?.pendingRtm?.active
+      ? getNextRequiredBid(auction, onBlock)
+      : null;
 
   return {
     auction: {
       ...auction,
-      userFranchiseId: seed.franById.get(String(auction.userFranchiseId)) || null,
-      seasonId: seed.seasonById.get(String(auction.seasonId)) || null,
+      userFranchiseId: auction.userFranchiseId?._id || auction.userFranchiseId || null,
     },
+    season: seed.seasonById.get(String(auction.seasonId)) || null,
     currentPlayer: onBlock
       ? {
           auctionPlayerId: onBlock._id,
           basePrice: onBlock.basePrice,
           setName: onBlock.setName,
           status: onBlock.status,
+          soldPrice: onBlock.soldPrice || 0,
+          soldToFranchiseId: onBlock.soldToFranchiseId || null,
           rtmEligibleFranchiseId: onBlock.rtmEligibleFranchiseId || null,
           player: onBlockPlayer,
         }
       : null,
     nextBidAmount,
     squads: hydratedSquads,
-    recentBids: bids.slice(0, 12),
+    recentBids: bids.slice(0, 20),
     upcomingPlayers: upcomingDocs,
+    unsoldPlayers: unsoldDocs,
     setsSummary: Array.from(setsMap.values()).sort((a, b) => a.setOrder - b.setOrder),
     progressCounts,
   };
@@ -513,7 +545,13 @@ function advanceLotOrComplete(seed, entry) {
   const { auction, auctionPlayers } = entry;
   const nextUp = auctionPlayers
     .filter((ap) => ap.status === 'UPCOMING')
-    .sort((a, b) => a.setOrder - b.setOrder || a.lotOrder - b.lotOrder)[0];
+    .sort(
+      (a, b) =>
+        a.setOrder - b.setOrder ||
+        (a.listSrNo ?? 9999) - (b.listSrNo ?? 9999) ||
+        (b.overallRating || 0) - (a.overallRating || 0) ||
+        a.lotOrder - b.lotOrder
+    )[0];
 
   if (!nextUp) {
     auction.status = 'COMPLETED';
@@ -824,7 +862,11 @@ export const browserAuctionEngine = {
       maxRetentions: overrides.maxRetentions ?? rp.maxRetentions ?? 6,
       maxRtmCards: overrides.maxRtmCards ?? 2,
       retentionSlabs: rp.retentionSlabs || [18 * CRORE, 14 * CRORE, 11 * CRORE, 18 * CRORE, 14 * CRORE, 4 * CRORE],
-      incrementSlabs: DEFAULT_INCREMENT_SLABS,
+      incrementSlabs:
+        overrides.incrementSlabs ??
+        (Array.isArray(rp.incrementSlabs) && rp.incrementSlabs.length > 0
+          ? rp.incrementSlabs
+          : DEFAULT_INCREMENT_SLABS),
     };
 
     const auctionId = `auc_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 7)}`;
@@ -915,6 +957,7 @@ export const browserAuctionEngine = {
         overseasCount: osCount,
         rtmCardsTotal: config.rtmEnabled ? config.maxRtmCards : 0,
         rtmCardsUsed: 0,
+        rtmCardsRemaining: config.rtmEnabled ? config.maxRtmCards : 0,
         playingXI: [],
         players: ownedPlayers,
       };
@@ -925,10 +968,16 @@ export const browserAuctionEngine = {
         ? seed.players.filter((p) => (p.seasonAssociations || []).includes('IPL_2027_OFFICIAL'))
         : seed.players.filter((p) => (p.seasonAssociations || []).includes(seasonCode) || seasonCode === 'CUSTOM_MEGA');
 
+    const is2027 = seasonCode === 'IPL_2027_OFFICIAL';
     const auctionPlayers = poolPlayers
       .filter((p) => !ownershipMap.has(String(p._id)))
       .map((p, idx) => {
-        const setName = p.auctionSet || p.defaultSet || 'GENERAL';
+        const setName = is2027
+          ? p.auctionSetCode || p.auctionSet || p.defaultSet || 'GENERAL'
+          : p.auctionSet || p.defaultSet || 'GENERAL';
+        const setOrder = is2027
+          ? p.auctionSetNo ?? getSetOrder(setName, p.auctionSetOrder)
+          : getSetOrder(setName, p.auctionSetOrder);
         return {
           _id: `ap_${auctionId}_${p.slug}`,
           auctionId,
@@ -937,7 +986,8 @@ export const browserAuctionEngine = {
           isOverseas: Boolean(p.isOverseas),
           basePrice: p.basePrice || 30 * LAKH,
           setName,
-          setOrder: getSetOrder(setName, p.auctionSetOrder),
+          setOrder,
+          listSrNo: is2027 ? p.listSrNo ?? 9999 : 9999,
           lotOrder: idx + 1,
           status: 'UPCOMING',
           roundNumber: 1,
@@ -1038,6 +1088,13 @@ export const browserAuctionEngine = {
     if (auction.status !== 'IN_PROGRESS') {
       throw createApiError(409, 'AUCTION_NOT_IN_PROGRESS', 'Auction lot is not currently accepting bids');
     }
+    if (auction.currentLot?.pendingRtm?.active) {
+      throw createApiError(409, 'RTM_DECISION_PENDING', 'Right-to-Match decision is pending on the current player');
+    }
+    if (auction.currentLot?.expiresAt && Date.now() > new Date(auction.currentLot.expiresAt).getTime()) {
+      throw createApiError(409, 'LOT_EXPIRED', 'Bidding countdown for this player has already expired');
+    }
+
     const lotPlayer = auctionPlayers.find(
       (ap) => String(ap._id) === String(auction.currentLot?.auctionPlayerId)
     );
@@ -1047,11 +1104,17 @@ export const browserAuctionEngine = {
     if (String(auction.currentLot.highestBidderFranchiseId || '') === String(userSq.franchiseId)) {
       throw createApiError(409, 'ALREADY_HIGHEST_BIDDER', 'Your franchise already holds the highest bid');
     }
+    if ((auction.currentLot.passedFranchiseIds || []).some((fid) => String(fid) === String(userSq.franchiseId))) {
+      throw createApiError(409, 'FRANCHISE_PASSED', 'Your franchise has already passed on this player');
+    }
 
     const reqBid = getNextRequiredBid(auction, lotPlayer);
     const bidAmount = Number(amount);
     if (!Number.isInteger(bidAmount) || bidAmount < reqBid) {
       throw createApiError(400, 'INVALID_BID_AMOUNT', `Bid (${formatINR(bidAmount)}) is below required ${formatINR(reqBid)}`);
+    }
+    if (bidAmount !== reqBid) {
+      throw createApiError(400, 'INVALID_BID_STEP', `Bid must match the next increment step of ${formatINR(reqBid)}`);
     }
 
     const reserve = calculateRequiredPurseReserve({
@@ -1059,8 +1122,11 @@ export const browserAuctionEngine = {
       minSquadSize: auction.config.minSquadSize,
       minSlotReservePrice: auction.config.minSlotReservePrice,
     });
+    if (userSq.remainingPurse < bidAmount) {
+      throw createApiError(409, 'INSUFFICIENT_PURSE', `Insufficient purse: remaining ${formatINR(userSq.remainingPurse)}, bid ${formatINR(bidAmount)}`);
+    }
     if (userSq.remainingPurse - bidAmount < reserve) {
-      throw createApiError(409, 'INSUFFICIENT_PURSE', 'Insufficient remaining purse after slot reserve');
+      throw createApiError(409, 'PURSE_RESERVE_VIOLATION', `Must keep ${formatINR(reserve)} reserved to meet minimum squad size (${auction.config.minSquadSize})`);
     }
     if (userSq.squadSize >= auction.config.maxSquadSize) {
       throw createApiError(409, 'SQUAD_FULL', 'Squad has reached maximum size');
@@ -1069,22 +1135,24 @@ export const browserAuctionEngine = {
       throw createApiError(409, 'OVERSEAS_LIMIT_REACHED', 'Maximum overseas limit reached');
     }
 
+    const isOpening = !auction.currentLot.highestBidderFranchiseId;
     auction.currentLot.currentBid = bidAmount;
     auction.currentLot.highestBidderFranchiseId = userSq.franchiseId;
-    auction.currentLot.passedFranchiseIds = (auction.currentLot.passedFranchiseIds || []).filter(
-      (fid) => String(fid) !== String(userSq.franchiseId)
-    );
-    if (auction.config.resetCountdownOnBid) {
-      auction.currentLot.expiresAt = new Date(
-        Date.now() + (auction.config.lotDurationSeconds || 15) * 1000
-      ).toISOString();
-    }
+
+    const nowMs = Date.now();
+    const minExtendedMs = nowMs + (auction.config.bidExtensionSeconds || 8) * 1000;
+    const resetMs = nowMs + (auction.config.lotDurationSeconds || 15) * 1000;
+    const currentExpMs = auction.currentLot.expiresAt ? new Date(auction.currentLot.expiresAt).getTime() : 0;
+    auction.currentLot.expiresAt = new Date(
+      auction.config.resetCountdownOnBid !== false ? resetMs : Math.max(currentExpMs, minExtendedMs)
+    ).toISOString();
 
     bids.unshift({
       _id: `bid_${Date.now()}_${bids.length}`,
       franchiseCode: userSq.franchiseCode,
       amount: bidAmount,
-      isAi: false,
+      bidType: isOpening ? 'OPENING' : 'INCREMENT',
+      isHuman: true,
       createdAt: new Date().toISOString(),
     });
     if (bids.length > 30) bids.length = 30;
@@ -1096,10 +1164,16 @@ export const browserAuctionEngine = {
   async passLot(id) {
     const seed = await ensureSeed();
     const { all, entry } = loadStateById(id);
+    if (entry.auction.status !== 'IN_PROGRESS') {
+      throw createApiError(409, 'AUCTION_NOT_IN_PROGRESS', 'Can only pass while auction is in progress');
+    }
     const userSq = entry.squads.find((s) => s.isUserControlled);
     if (userSq && entry.auction.currentLot) {
       const fId = String(userSq.franchiseId);
-      if (!entry.auction.currentLot.passedFranchiseIds.includes(fId)) {
+      if (String(entry.auction.currentLot.highestBidderFranchiseId || '') === fId) {
+        throw createApiError(409, 'CANNOT_PASS_WHILE_WINNING', 'Highest bidder cannot pass on the active lot');
+      }
+      if (!entry.auction.currentLot.passedFranchiseIds.some((pid) => String(pid) === fId)) {
         entry.auction.currentLot.passedFranchiseIds.push(fId);
       }
       saveState(all, id, entry);
@@ -1113,18 +1187,42 @@ export const browserAuctionEngine = {
     const { auction, squads, auctionPlayers, bids } = entry;
 
     if (auction.status !== 'IN_PROGRESS') {
-      return { success: true, data: buildSnapshot(seed, entry) };
+      return {
+        success: true,
+        data: {
+          action: 'NO_OP',
+          decisions: [],
+          snapshot: buildSnapshot(seed, entry),
+        },
+      };
     }
 
     const expiresAtMs = auction.currentLot?.expiresAt ? new Date(auction.currentLot.expiresAt).getTime() : 0;
     if (expiresAtMs && Date.now() >= expiresAtMs) {
-      return this.resolveLot(id);
+      const resolved = await this.resolveLot(id);
+      return {
+        success: true,
+        data: {
+          action: resolved.data.auction.status,
+          decisions: [],
+          snapshot: resolved.data,
+        },
+      };
     }
 
     const lotPlayer = auctionPlayers.find(
       (ap) => String(ap._id) === String(auction.currentLot?.auctionPlayerId)
     );
-    if (!lotPlayer) return { success: true, data: buildSnapshot(seed, entry) };
+    if (!lotPlayer) {
+      return {
+        success: true,
+        data: {
+          action: 'NO_OP',
+          decisions: [],
+          snapshot: buildSnapshot(seed, entry),
+        },
+      };
+    }
 
     const playerDoc = seed.playerById.get(String(lotPlayer.playerId));
     const reqBid = getNextRequiredBid(auction, lotPlayer);
@@ -1145,6 +1243,16 @@ export const browserAuctionEngine = {
       if (sq.squadSize >= auction.config.maxSquadSize) continue;
       if (lotPlayer.isOverseas && sq.overseasCount >= auction.config.maxOverseas) continue;
 
+      const reserveNeeded = calculateRequiredPurseReserve({
+        squadSize: sq.squadSize,
+        minSquadSize: auction.config.minSquadSize,
+        minSlotReservePrice: auction.config.minSlotReservePrice,
+      });
+      if (sq.remainingPurse - reqBid < reserveNeeded) {
+        passedSet.add(String(sq.franchiseId));
+        continue;
+      }
+
       const ceiling = evaluatePlayerCeiling({ auction, lotPlayer, playerDoc, squad: sq, upcomingByRole });
       if (ceiling >= reqBid) {
         candidates.push({ sq, ceiling });
@@ -1156,27 +1264,37 @@ export const browserAuctionEngine = {
     auction.currentLot.passedFranchiseIds = Array.from(passedSet);
 
     if (candidates.length > 0) {
-      candidates.sort((a, b) => b.ceiling - a.ceiling);
+      candidates.sort((a, b) => b.ceiling - a.ceiling || b.sq.remainingPurse - a.sq.remainingPurse);
       const chosen = candidates[0].sq;
       auction.currentLot.currentBid = reqBid;
       auction.currentLot.highestBidderFranchiseId = chosen.franchiseId;
-      if (auction.config.resetCountdownOnBid) {
-        auction.currentLot.expiresAt = new Date(
-          Date.now() + (auction.config.lotDurationSeconds || 15) * 1000
-        ).toISOString();
-      }
+      const nowMs = Date.now();
+      const minExtendedMs = nowMs + (auction.config.bidExtensionSeconds || 8) * 1000;
+      const resetMs = nowMs + (auction.config.lotDurationSeconds || 15) * 1000;
+      const currentExpMs = auction.currentLot.expiresAt ? new Date(auction.currentLot.expiresAt).getTime() : 0;
+      auction.currentLot.expiresAt = new Date(
+        auction.config.resetCountdownOnBid !== false ? resetMs : Math.max(currentExpMs, minExtendedMs)
+      ).toISOString();
       bids.unshift({
         _id: `bid_${Date.now()}_${bids.length}`,
         franchiseCode: chosen.franchiseCode,
         amount: reqBid,
-        isAi: true,
+        bidType: 'AI_BID',
+        isHuman: false,
         createdAt: new Date().toISOString(),
       });
       if (bids.length > 30) bids.length = 30;
     }
 
     saveState(all, id, entry);
-    return { success: true, data: buildSnapshot(seed, entry) };
+    return {
+      success: true,
+      data: {
+        action: candidates.length > 0 ? 'AI_BID_PLACED' : 'ALL_AI_PASSED',
+        decisions: [],
+        snapshot: buildSnapshot(seed, entry),
+      },
+    };
   },
 
   async resolveLot(id) {
@@ -1232,6 +1350,10 @@ export const browserAuctionEngine = {
   async pauseAuction(id) {
     const seed = await ensureSeed();
     const { all, entry } = loadStateById(id);
+    const expiresMs = entry.auction.currentLot?.expiresAt
+      ? new Date(entry.auction.currentLot.expiresAt).getTime()
+      : Date.now();
+    entry.auction.remainingMsOnPause = Math.max(0, expiresMs - Date.now());
     entry.auction.status = 'PAUSED';
     saveState(all, id, entry);
     return { success: true, data: buildSnapshot(seed, entry) };
@@ -1240,6 +1362,14 @@ export const browserAuctionEngine = {
   async resumeAuction(id) {
     const seed = await ensureSeed();
     const { all, entry } = loadStateById(id);
+    const remaining =
+      entry.auction.remainingMsOnPause > 0
+        ? entry.auction.remainingMsOnPause
+        : (entry.auction.config?.lotDurationSeconds || 15) * 1000;
+    if (entry.auction.currentLot) {
+      entry.auction.currentLot.expiresAt = new Date(Date.now() + remaining).toISOString();
+    }
+    entry.auction.remainingMsOnPause = 0;
     entry.auction.status = 'IN_PROGRESS';
     saveState(all, id, entry);
     return { success: true, data: buildSnapshot(seed, entry) };

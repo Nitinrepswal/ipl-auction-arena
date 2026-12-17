@@ -63,7 +63,8 @@ export function createApp() {
 
   const apiLimiter = rateLimit({
     windowMs: 15 * 60 * 1000,
-    max: 500,
+    max: 5000,
+    skip: (req) => req.path.endsWith('/tick'),
     standardHeaders: true,
     legacyHeaders: false,
   });
