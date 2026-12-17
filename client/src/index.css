@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #050811;
+    background-image:
+      radial-gradient(ellipse 65% 45% at 15% -5%, rgba(59, 130, 246, 0.16), transparent 65%),
+      radial-gradient(ellipse 65% 45% at 85% -5%, rgba(245, 158, 11, 0.12), transparent 65%),
+      linear-gradient(180deg, #070C1B 0%, #050811 55%, #04060D 100%);
+    background-attachment: fixed;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes gavelSlam {
+  0% {
+    opacity: 0;
+    transform: scale(1.35) rotate(-6deg);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(0.96) rotate(1deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes bidFlash {
+  0% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-gavel-slam {
+  animation: gavelSlam 0.32s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-bid-flash {
+  animation: bidFlash 0.28s ease-out;
+}
+
+@keyframes stadiumPan {
+  0% {
+    transform: scale(1.03) translate3d(0%, 0%, 0);
+  }
+  50% {
+    transform: scale(1.09) translate3d(-1.4%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1.03) translate3d(0%, 0%, 0);
+  }
+}
+
+@keyframes spotlightPulse {
+  0%,
+  100% {
+    opacity: 0.48;
+  }
+  50% {
+    opacity: 0.78;
+  }
+}
+
+@keyframes gavelImpact {
+  0% {
+    opacity: 0;
+    transform: scale(1.6) rotate(-14deg);
+  }
+  55% {
+    opacity: 1;
+    transform: scale(0.92) rotate(3deg);
+  }
+  80% {
+    transform: scale(1.04) rotate(-1deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes lotSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-stadium-pan {
+  animation: stadiumPan 26s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-spotlight-pulse {
+  animation: spotlightPulse 5.5s ease-in-out infinite;
+}
+
+.animate-gavel-impact {
+  animation: gavelImpact 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-lot-slide-in {
+  animation: lotSlideIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-stadium-pan,
+  .animate-spotlight-pulse {
+    animation: none;
+  }
+}

@@ -1,0 +1,6062 @@
+{
+  "virat-kohli": {
+    "uniquePlayerId": "espn-253802",
+    "cricsheetId": "ba607b88",
+    "cricinfoId": "253802",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/253802.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Virat_Kohli",
+    "dateOfBirth": "1988-11-05",
+    "age": 36,
+    "iplDebutSeason": 2008,
+    "previousFranchises": [
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 282,
+          "innings": 275,
+          "runs": 9346,
+          "average": 40.46,
+          "strikeRate": 134.86,
+          "highestScore": "113*",
+          "fifties": 69,
+          "hundreds": 9,
+          "fours": 846,
+          "sixes": 316
+        },
+        "previousSeason": {
+          "matches": 16,
+          "innings": 16,
+          "runs": 675,
+          "average": 56.25,
+          "strikeRate": 165.85,
+          "highestScore": "105*",
+          "fifties": 5,
+          "hundreds": 1,
+          "fours": 73,
+          "sixes": 25
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 282,
+          "overs": 41.5,
+          "wickets": 4,
+          "average": 92.0,
+          "economy": 8.8,
+          "strikeRate": 62.75,
+          "bestFigures": "2/25"
+        },
+        "previousSeason": {
+          "matches": 16,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 126,
+        "stumpings": 0,
+        "runOuts": 20
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2008\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/virat-kohli.jpg",
+    "imageSource": "GODL-India",
+    "imageAttribution": "Prime Minister's Office"
+  },
+  "rohit-sharma": {
+    "uniquePlayerId": "espn-34102",
+    "cricsheetId": "740742ef",
+    "cricinfoId": "34102",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/34102.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Rohit_Sharma",
+    "dateOfBirth": "1987-04-30",
+    "age": 37,
+    "iplDebutSeason": 2008,
+    "previousFranchises": [
+      "Mumbai Indians",
+      "Deccan Chargers"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 281,
+          "innings": 275,
+          "runs": 7331,
+          "average": 29.92,
+          "strikeRate": 132.88,
+          "highestScore": "109*",
+          "fifties": 49,
+          "hundreds": 2,
+          "fours": 661,
+          "sixes": 323
+        },
+        "previousSeason": {
+          "matches": 9,
+          "innings": 9,
+          "runs": 283,
+          "average": 31.44,
+          "strikeRate": 157.22,
+          "highestScore": "84",
+          "fifties": 2,
+          "hundreds": 0,
+          "fours": 21,
+          "sixes": 21
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 281,
+          "overs": 56.3,
+          "wickets": 15,
+          "average": 30.2,
+          "economy": 8.02,
+          "strikeRate": 22.6,
+          "bestFigures": "4/6"
+        },
+        "previousSeason": {
+          "matches": 9,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 102,
+        "stumpings": 0,
+        "runOuts": 11
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2008\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/rohit-sharma.jpg",
+    "imageSource": "GODL-India",
+    "imageAttribution": "Prime Minister's Office"
+  },
+  "suryakumar-yadav": {
+    "uniquePlayerId": "espn-446507",
+    "cricsheetId": "271f83cd",
+    "cricinfoId": "446507",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/446507.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Suryakumar_Yadav",
+    "dateOfBirth": "1990-09-14",
+    "age": 34,
+    "iplDebutSeason": 2012,
+    "previousFranchises": [
+      "Kolkata Knight Riders",
+      "Mumbai Indians"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 179,
+          "innings": 164,
+          "runs": 4581,
+          "average": 33.68,
+          "strikeRate": 148.54,
+          "highestScore": "103*",
+          "fifties": 31,
+          "hundreds": 2,
+          "fours": 482,
+          "sixes": 178
+        },
+        "previousSeason": {
+          "matches": 13,
+          "innings": 13,
+          "runs": 270,
+          "average": 20.77,
+          "strikeRate": 147.54,
+          "highestScore": "60",
+          "fifties": 2,
+          "hundreds": 0,
+          "fours": 28,
+          "sixes": 10
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 179,
+          "overs": 1.0,
+          "wickets": 0,
+          "average": null,
+          "economy": 8.0,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 13,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 77,
+        "stumpings": 0,
+        "runOuts": 2
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2012\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/suryakumar-yadav.jpg",
+    "imageSource": "CC BY 3.0",
+    "imageAttribution": "Kolkata Knight Riders - Official"
+  },
+  "shubman-gill": {
+    "uniquePlayerId": "espn-1070173",
+    "cricsheetId": "b4b99816",
+    "cricinfoId": "1070173",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1070173.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Shubman_Gill",
+    "dateOfBirth": "1999-09-08",
+    "age": 25,
+    "iplDebutSeason": 2018,
+    "previousFranchises": [
+      "Kolkata Knight Riders",
+      "Gujarat Titans"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 134,
+          "innings": 130,
+          "runs": 4598,
+          "average": 40.33,
+          "strikeRate": 142.09,
+          "highestScore": "129",
+          "fifties": 32,
+          "hundreds": 5,
+          "fours": 446,
+          "sixes": 152
+        },
+        "previousSeason": {
+          "matches": 16,
+          "innings": 16,
+          "runs": 732,
+          "average": 45.75,
+          "strikeRate": 163.03,
+          "highestScore": "104",
+          "fifties": 6,
+          "hundreds": 1,
+          "fours": 74,
+          "sixes": 33
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 134,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 16,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 57,
+        "stumpings": 0,
+        "runOuts": 2
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2018\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/shubman-gill.jpg",
+    "imageSource": "CC BY 3.0",
+    "imageAttribution": "Bollywood Hungama"
+  },
+  "yashasvi-jaiswal": {
+    "uniquePlayerId": "espn-1151278",
+    "cricsheetId": "6c19c6e5",
+    "cricinfoId": "1151278",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1151278.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Yashasvi_Jaiswal",
+    "dateOfBirth": "2001-12-28",
+    "age": 23,
+    "iplDebutSeason": 2020,
+    "previousFranchises": [
+      "Rajasthan Royals"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 82,
+          "innings": 82,
+          "runs": 2593,
+          "average": 33.68,
+          "strikeRate": 152.8,
+          "highestScore": "124",
+          "fifties": 18,
+          "hundreds": 2,
+          "fours": 310,
+          "sixes": 110
+        },
+        "previousSeason": {
+          "matches": 16,
+          "innings": 16,
+          "runs": 427,
+          "average": 30.5,
+          "strikeRate": 152.5,
+          "highestScore": "77*",
+          "fifties": 3,
+          "hundreds": 0,
+          "fours": 52,
+          "sixes": 18
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 82,
+          "overs": 0.1,
+          "wickets": 0,
+          "average": null,
+          "economy": 36.0,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 16,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 32,
+        "stumpings": 0,
+        "runOuts": 3
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2020\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/yashasvi-jaiswal.jpg",
+    "imageSource": "GODL-India",
+    "imageAttribution": "Prime Minister's Office"
+  },
+  "shreyas-iyer": {
+    "uniquePlayerId": "espn-642519",
+    "cricsheetId": "85ec8e33",
+    "cricinfoId": "642519",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/642519.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Shreyas_Iyer",
+    "dateOfBirth": "1994-12-06",
+    "age": 30,
+    "iplDebutSeason": 2015,
+    "previousFranchises": [
+      "Delhi Daredevils",
+      "Delhi Capitals",
+      "Kolkata Knight Riders",
+      "Punjab Kings"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 147,
+          "innings": 144,
+          "runs": 4233,
+          "average": 35.87,
+          "strikeRate": 136.77,
+          "highestScore": "101*",
+          "fifties": 32,
+          "hundreds": 1,
+          "fours": 354,
+          "sixes": 182
+        },
+        "previousSeason": {
+          "matches": 14,
+          "innings": 13,
+          "runs": 498,
+          "average": 55.33,
+          "strikeRate": 168.81,
+          "highestScore": "101*",
+          "fifties": 5,
+          "hundreds": 1,
+          "fours": 39,
+          "sixes": 30
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 147,
+          "overs": 1.0,
+          "wickets": 0,
+          "average": null,
+          "economy": 7.0,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 14,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 64,
+        "stumpings": 0,
+        "runOuts": 9
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2015\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/shreyas-iyer.jpg",
+    "imageSource": "CC BY 3.0",
+    "imageAttribution": "247 Entertainment"
+  },
+  "ruturaj-gaikwad": {
+    "uniquePlayerId": "espn-1060380",
+    "cricsheetId": "45a43fe2",
+    "cricinfoId": "1060380",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1060380.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ruturaj_Gaikwad",
+    "dateOfBirth": "1997-01-31",
+    "age": 28,
+    "iplDebutSeason": 2020,
+    "previousFranchises": [
+      "Chennai Super Kings"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 85,
+          "innings": 84,
+          "runs": 2839,
+          "average": 38.36,
+          "strikeRate": 135.64,
+          "highestScore": "108*",
+          "fifties": 22,
+          "hundreds": 2,
+          "fours": 260,
+          "sixes": 107
+        },
+        "previousSeason": {
+          "matches": 14,
+          "innings": 14,
+          "runs": 337,
+          "average": 28.08,
+          "strikeRate": 123.44,
+          "highestScore": "74*",
+          "fifties": 2,
+          "hundreds": 0,
+          "fours": 29,
+          "sixes": 12
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 85,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 14,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 44,
+        "stumpings": 0,
+        "runOuts": 3
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2020\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/ruturaj-gaikwad.jpg",
+    "imageSource": "GODL-India",
+    "imageAttribution": "Prime Minister's Office"
+  },
+  "rinku-singh": {
+    "uniquePlayerId": "espn-723105",
+    "cricsheetId": "0a509d6b",
+    "cricinfoId": "723105",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/723105.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Rinku_Singh_(cricketer)",
+    "dateOfBirth": "1997-10-12",
+    "age": 27,
+    "iplDebutSeason": 2018,
+    "previousFranchises": [
+      "Kolkata Knight Riders"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 72,
+          "innings": 62,
+          "runs": 1398,
+          "average": 34.1,
+          "strikeRate": 146.23,
+          "highestScore": "87*",
+          "fifties": 6,
+          "hundreds": 0,
+          "fours": 115,
+          "sixes": 67
+        },
+        "previousSeason": {
+          "matches": 14,
+          "innings": 11,
+          "runs": 299,
+          "average": 59.8,
+          "strikeRate": 150.25,
+          "highestScore": "87*",
+          "fifties": 2,
+          "hundreds": 0,
+          "fours": 28,
+          "sixes": 11
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 72,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 14,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 52,
+        "stumpings": 0,
+        "runOuts": 3
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2018\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "travis-head": {
+    "uniquePlayerId": "espn-530011",
+    "cricsheetId": "12b610c2",
+    "cricinfoId": "530011",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/530011.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Travis_Head",
+    "dateOfBirth": "1993-12-29",
+    "age": 31,
+    "iplDebutSeason": 2016,
+    "previousFranchises": [
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 53,
+          "innings": 52,
+          "runs": 1556,
+          "average": 32.42,
+          "strikeRate": 170.05,
+          "highestScore": "102",
+          "fifties": 10,
+          "hundreds": 1,
+          "fours": 172,
+          "sixes": 78
+        },
+        "previousSeason": {
+          "matches": 15,
+          "innings": 15,
+          "runs": 410,
+          "average": 27.33,
+          "strikeRate": 170.12,
+          "highestScore": "76",
+          "fifties": 2,
+          "hundreds": 0,
+          "fours": 46,
+          "sixes": 23
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 53,
+          "overs": 10.4,
+          "wickets": 3,
+          "average": 40.0,
+          "economy": 11.25,
+          "strikeRate": 21.33,
+          "bestFigures": "2/30"
+        },
+        "previousSeason": {
+          "matches": 15,
+          "overs": 1.0,
+          "wickets": 1,
+          "average": 7.0,
+          "economy": 7.0,
+          "strikeRate": 6.0,
+          "bestFigures": "1/7"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 6,
+        "stumpings": 0,
+        "runOuts": 0
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2016\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/travis-head.jpg",
+    "imageSource": "CC BY-SA 4.0",
+    "imageAttribution": "Calistemon"
+  },
+  "faf-du-plessis": {
+    "uniquePlayerId": "espn-44828",
+    "cricsheetId": "3355b542",
+    "cricinfoId": "44828",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/44828.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Faf_du_Plessis",
+    "dateOfBirth": "1984-07-13",
+    "age": 40,
+    "iplDebutSeason": 2012,
+    "previousFranchises": [
+      "Rising Pune Supergiant",
+      "Chennai Super Kings",
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru",
+      "Delhi Capitals",
+      "Rising Pune Supergiants"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 154,
+          "innings": 147,
+          "runs": 4773,
+          "average": 35.1,
+          "strikeRate": 135.79,
+          "highestScore": "96",
+          "fifties": 39,
+          "hundreds": 0,
+          "fours": 439,
+          "sixes": 174
+        },
+        "previousSeason": {
+          "matches": 10,
+          "innings": 9,
+          "runs": 202,
+          "average": 22.44,
+          "strikeRate": 123.93,
+          "highestScore": "62",
+          "fifties": 2,
+          "hundreds": 0,
+          "fours": 18,
+          "sixes": 8
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 154,
+          "overs": 1.0,
+          "wickets": 0,
+          "average": null,
+          "economy": 16.0,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 10,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 86,
+        "stumpings": 0,
+        "runOuts": 5
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2012\u20132025) | Latest Season: IPL 2025",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/faf-du-plessis.jpg",
+    "imageSource": "Public domain",
+    "imageAttribution": "Dave Morton"
+  },
+  "ms-dhoni": {
+    "uniquePlayerId": "espn-28081",
+    "cricsheetId": "4a8a2e3b",
+    "cricinfoId": "28081",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/28081.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/MS_Dhoni",
+    "dateOfBirth": "1981-07-07",
+    "age": 43,
+    "iplDebutSeason": 2008,
+    "previousFranchises": [
+      "Rising Pune Supergiant",
+      "Chennai Super Kings",
+      "Rising Pune Supergiants"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 277,
+          "innings": 241,
+          "runs": 5439,
+          "average": 38.3,
+          "strikeRate": 137.45,
+          "highestScore": "84*",
+          "fifties": 24,
+          "hundreds": 0,
+          "fours": 375,
+          "sixes": 264
+        },
+        "previousSeason": {
+          "matches": 14,
+          "innings": 13,
+          "runs": 196,
+          "average": 24.5,
+          "strikeRate": 135.17,
+          "highestScore": "30*",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 12,
+          "sixes": 12
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 277,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 14,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 158,
+        "stumpings": 47,
+        "runOuts": 53
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2008\u20132025) | Latest Season: IPL 2025",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/ms-dhoni.jpg",
+    "imageSource": "GODL-India",
+    "imageAttribution": "President's Secretariat"
+  },
+  "rishabh-pant": {
+    "uniquePlayerId": "espn-931581",
+    "cricsheetId": "919a3be2",
+    "cricinfoId": "931581",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/931581.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Rishabh_Pant",
+    "dateOfBirth": "1997-10-04",
+    "age": 27,
+    "iplDebutSeason": 2016,
+    "previousFranchises": [
+      "Delhi Daredevils",
+      "Delhi Capitals",
+      "Lucknow Super Giants"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 139,
+          "innings": 136,
+          "runs": 3879,
+          "average": 33.73,
+          "strikeRate": 146.71,
+          "highestScore": "128*",
+          "fifties": 20,
+          "hundreds": 2,
+          "fours": 350,
+          "sixes": 181
+        },
+        "previousSeason": {
+          "matches": 14,
+          "innings": 13,
+          "runs": 313,
+          "average": 28.45,
+          "strikeRate": 137.89,
+          "highestScore": "68*",
+          "fifties": 1,
+          "hundreds": 0,
+          "fours": 30,
+          "sixes": 11
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 139,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 14,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 90,
+        "stumpings": 24,
+        "runOuts": 7
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2016\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/rishabh-pant.jpg",
+    "imageSource": "GODL-India",
+    "imageAttribution": "Prime Minister's Office"
+  },
+  "kl-rahul": {
+    "uniquePlayerId": "espn-422108",
+    "cricsheetId": "b17e2f24",
+    "cricinfoId": "422108",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/422108.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/KL_Rahul",
+    "dateOfBirth": "1992-04-18",
+    "age": 32,
+    "iplDebutSeason": 2013,
+    "previousFranchises": [
+      "Kings XI Punjab",
+      "Punjab Kings",
+      "Lucknow Super Giants",
+      "Delhi Capitals",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 160,
+          "innings": 149,
+          "runs": 5828,
+          "average": 46.62,
+          "strikeRate": 139.16,
+          "highestScore": "152*",
+          "fifties": 45,
+          "hundreds": 6,
+          "fours": 509,
+          "sixes": 239
+        },
+        "previousSeason": {
+          "matches": 14,
+          "innings": 14,
+          "runs": 593,
+          "average": 45.62,
+          "strikeRate": 174.41,
+          "highestScore": "152*",
+          "fifties": 5,
+          "hundreds": 1,
+          "fours": 56,
+          "sixes": 31
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 160,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 14,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 83,
+        "stumpings": 8,
+        "runOuts": 11
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2013\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/kl-rahul.jpg",
+    "imageSource": "CC BY-SA 2.0",
+    "imageAttribution": "NAPARAZZI"
+  },
+  "sanju-samson": {
+    "uniquePlayerId": "espn-425943",
+    "cricsheetId": "a4cc73aa",
+    "cricinfoId": "425943",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/425943.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanju_Samson",
+    "dateOfBirth": "1994-11-11",
+    "age": 30,
+    "iplDebutSeason": 2013,
+    "previousFranchises": [
+      "Delhi Daredevils",
+      "Rajasthan Royals",
+      "Chennai Super Kings"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 190,
+          "innings": 185,
+          "runs": 5181,
+          "average": 31.79,
+          "strikeRate": 141.13,
+          "highestScore": "119",
+          "fifties": 27,
+          "hundreds": 5,
+          "fours": 432,
+          "sixes": 243
+        },
+        "previousSeason": {
+          "matches": 14,
+          "innings": 14,
+          "runs": 477,
+          "average": 43.36,
+          "strikeRate": 165.62,
+          "highestScore": "115*",
+          "fifties": 1,
+          "hundreds": 2,
+          "fours": 53,
+          "sixes": 24
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 190,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 14,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 90,
+        "stumpings": 19,
+        "runOuts": 28
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2013\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/sanju-samson.jpg",
+    "imageSource": "GODL-India",
+    "imageAttribution": "Prime Minister's Office"
+  },
+  "jos-buttler": {
+    "uniquePlayerId": "espn-308967",
+    "cricsheetId": "99b75528",
+    "cricinfoId": "308967",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/308967.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Jos_Buttler",
+    "dateOfBirth": "1990-09-08",
+    "age": 34,
+    "iplDebutSeason": 2016,
+    "previousFranchises": [
+      "Mumbai Indians",
+      "Rajasthan Royals",
+      "Gujarat Titans"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 138,
+          "innings": 136,
+          "runs": 4647,
+          "average": 39.72,
+          "strikeRate": 149.66,
+          "highestScore": "124",
+          "fifties": 28,
+          "hundreds": 7,
+          "fours": 458,
+          "sixes": 211
+        },
+        "previousSeason": {
+          "matches": 17,
+          "innings": 17,
+          "runs": 526,
+          "average": 37.57,
+          "strikeRate": 152.46,
+          "highestScore": "60",
+          "fifties": 4,
+          "hundreds": 0,
+          "fours": 51,
+          "sixes": 26
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 138,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 17,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 88,
+        "stumpings": 4,
+        "runOuts": 8
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2016\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/jos-buttler.jpg",
+    "imageSource": "CC BY-SA 4.0",
+    "imageAttribution": "Ytfc23"
+  },
+  "heinrich-klaasen": {
+    "uniquePlayerId": "espn-436757",
+    "cricsheetId": "235c2bb6",
+    "cricinfoId": "436757",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/436757.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Heinrich_Klaasen",
+    "dateOfBirth": "1991-07-30",
+    "age": 33,
+    "iplDebutSeason": 2018,
+    "previousFranchises": [
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 64,
+          "innings": 60,
+          "runs": 2104,
+          "average": 42.08,
+          "strikeRate": 166.72,
+          "highestScore": "105*",
+          "fifties": 13,
+          "hundreds": 2,
+          "fours": 146,
+          "sixes": 120
+        },
+        "previousSeason": {
+          "matches": 15,
+          "innings": 15,
+          "runs": 624,
+          "average": 48.0,
+          "strikeRate": 160.0,
+          "highestScore": "69",
+          "fifties": 6,
+          "hundreds": 0,
+          "fours": 48,
+          "sixes": 31
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 64,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 15,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 35,
+        "stumpings": 7,
+        "runOuts": 8
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2018\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "nicholas-pooran": {
+    "uniquePlayerId": "espn-604302",
+    "cricsheetId": "3241e3fd",
+    "cricinfoId": "604302",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/604302.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Nicholas_Pooran",
+    "dateOfBirth": "1995-10-02",
+    "age": 29,
+    "iplDebutSeason": 2019,
+    "previousFranchises": [
+      "Kings XI Punjab",
+      "Punjab Kings",
+      "Sunrisers Hyderabad",
+      "Lucknow Super Giants"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 104,
+          "innings": 100,
+          "runs": 2527,
+          "average": 31.99,
+          "strikeRate": 163.77,
+          "highestScore": "87*",
+          "fifties": 15,
+          "hundreds": 0,
+          "fours": 168,
+          "sixes": 186
+        },
+        "previousSeason": {
+          "matches": 14,
+          "innings": 14,
+          "runs": 234,
+          "average": 18.0,
+          "strikeRate": 127.17,
+          "highestScore": "63",
+          "fifties": 1,
+          "hundreds": 0,
+          "fours": 11,
+          "sixes": 19
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 104,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 14,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 45,
+        "stumpings": 4,
+        "runOuts": 6
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2019\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "ishan-kishan": {
+    "uniquePlayerId": "espn-720471",
+    "cricsheetId": "752f7486",
+    "cricinfoId": "720471",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/720471.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ishan_Kishan",
+    "dateOfBirth": "1998-07-18",
+    "age": 26,
+    "iplDebutSeason": 2016,
+    "previousFranchises": [
+      "Gujarat Lions",
+      "Mumbai Indians",
+      "Sunrisers Hyderabad"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 134,
+          "innings": 127,
+          "runs": 3600,
+          "average": 30.51,
+          "strikeRate": 143.54,
+          "highestScore": "106*",
+          "fifties": 23,
+          "hundreds": 1,
+          "fours": 348,
+          "sixes": 166
+        },
+        "previousSeason": {
+          "matches": 15,
+          "innings": 15,
+          "runs": 602,
+          "average": 40.13,
+          "strikeRate": 182.42,
+          "highestScore": "91",
+          "fifties": 6,
+          "hundreds": 0,
+          "fours": 60,
+          "sixes": 32
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 134,
+          "overs": 0.1,
+          "wickets": 0,
+          "average": null,
+          "economy": 24.0,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 15,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 68,
+        "stumpings": 6,
+        "runOuts": 15
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2016\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/ishan-kishan.jpg",
+    "imageSource": "CC BY 3.0",
+    "imageAttribution": "Tata Ipl 2022"
+  },
+  "hardik-pandya": {
+    "uniquePlayerId": "espn-625371",
+    "cricsheetId": "dbe50b21",
+    "cricinfoId": "625371",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/625371.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Hardik_Pandya",
+    "dateOfBirth": "1993-10-11",
+    "age": 31,
+    "iplDebutSeason": 2015,
+    "previousFranchises": [
+      "Mumbai Indians",
+      "Gujarat Titans"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 162,
+          "innings": 150,
+          "runs": 2964,
+          "average": 27.96,
+          "strikeRate": 146.37,
+          "highestScore": "91",
+          "fifties": 10,
+          "hundreds": 0,
+          "fours": 228,
+          "sixes": 156
+        },
+        "previousSeason": {
+          "matches": 10,
+          "innings": 10,
+          "runs": 206,
+          "average": 22.89,
+          "strikeRate": 138.26,
+          "highestScore": "40",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 21,
+          "sixes": 7
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 162,
+          "overs": 294.0,
+          "wickets": 82,
+          "average": 33.55,
+          "economy": 9.36,
+          "strikeRate": 21.51,
+          "bestFigures": "5/36"
+        },
+        "previousSeason": {
+          "matches": 10,
+          "overs": 22.4,
+          "wickets": 4,
+          "average": 64.75,
+          "economy": 11.43,
+          "strikeRate": 34.0,
+          "bestFigures": "1/18"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 75,
+        "stumpings": 0,
+        "runOuts": 7
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2015\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/hardik-pandya.jpg",
+    "imageSource": "GODL-India",
+    "imageAttribution": "Prime Minister's Office"
+  },
+  "ravindra-jadeja": {
+    "uniquePlayerId": "espn-234675",
+    "cricsheetId": "fe93fd9d",
+    "cricinfoId": "234675",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/234675.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ravindra_Jadeja",
+    "dateOfBirth": "1988-12-06",
+    "age": 36,
+    "iplDebutSeason": 2008,
+    "previousFranchises": [
+      "Gujarat Lions",
+      "Chennai Super Kings",
+      "Rajasthan Royals",
+      "Kochi Tuskers Kerala"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 267,
+          "innings": 205,
+          "runs": 3526,
+          "average": 29.14,
+          "strikeRate": 130.64,
+          "highestScore": "77*",
+          "fifties": 5,
+          "hundreds": 0,
+          "fours": 264,
+          "sixes": 122
+        },
+        "previousSeason": {
+          "matches": 14,
+          "innings": 11,
+          "runs": 266,
+          "average": 66.5,
+          "strikeRate": 135.03,
+          "highestScore": "45*",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 24,
+          "sixes": 5
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 267,
+          "overs": 709.0,
+          "wickets": 180,
+          "average": 30.36,
+          "economy": 7.71,
+          "strikeRate": 23.63,
+          "bestFigures": "5/16"
+        },
+        "previousSeason": {
+          "matches": 14,
+          "overs": 33.0,
+          "wickets": 10,
+          "average": 27.7,
+          "economy": 8.39,
+          "strikeRate": 19.8,
+          "bestFigures": "2/8"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 111,
+        "stumpings": 0,
+        "runOuts": 25
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2008\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/ravindra-jadeja.jpg",
+    "imageSource": "GODL-India",
+    "imageAttribution": "Prime Minister's Office"
+  },
+  "axar-patel": {
+    "uniquePlayerId": "espn-554691",
+    "cricsheetId": "2e171977",
+    "cricinfoId": "554691",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/554691.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Axar_Patel",
+    "dateOfBirth": "1994-01-20",
+    "age": 31,
+    "iplDebutSeason": 2014,
+    "previousFranchises": [
+      "Kings XI Punjab",
+      "Delhi Capitals"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 177,
+          "innings": 134,
+          "runs": 2089,
+          "average": 21.54,
+          "strikeRate": 133.74,
+          "highestScore": "66",
+          "fifties": 4,
+          "hundreds": 0,
+          "fours": 146,
+          "sixes": 100
+        },
+        "previousSeason": {
+          "matches": 14,
+          "innings": 11,
+          "runs": 173,
+          "average": 17.3,
+          "strikeRate": 131.06,
+          "highestScore": "56",
+          "fifties": 1,
+          "hundreds": 0,
+          "fours": 16,
+          "sixes": 6
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 177,
+          "overs": 597.3,
+          "wickets": 139,
+          "average": 31.92,
+          "economy": 7.43,
+          "strikeRate": 25.79,
+          "bestFigures": "4/21"
+        },
+        "previousSeason": {
+          "matches": 14,
+          "overs": 44.0,
+          "wickets": 11,
+          "average": 32.73,
+          "economy": 8.18,
+          "strikeRate": 24.0,
+          "bestFigures": "2/18"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 86,
+        "stumpings": 0,
+        "runOuts": 5
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2014\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/axar-patel.jpg",
+    "imageSource": "CC BY-SA 4.0",
+    "imageAttribution": "Anand Anil"
+  },
+  "sunil-narine": {
+    "uniquePlayerId": "espn-230558",
+    "cricsheetId": "9d430b40",
+    "cricinfoId": "230558",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/230558.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Sunil_Narine",
+    "dateOfBirth": "1989-05-26",
+    "age": 35,
+    "iplDebutSeason": 2012,
+    "previousFranchises": [
+      "Kolkata Knight Riders"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 201,
+          "innings": 122,
+          "runs": 1820,
+          "average": 17.84,
+          "strikeRate": 165.3,
+          "highestScore": "109",
+          "fifties": 7,
+          "hundreds": 1,
+          "fours": 191,
+          "sixes": 120
+        },
+        "previousSeason": {
+          "matches": 13,
+          "innings": 4,
+          "runs": 40,
+          "average": 13.33,
+          "strikeRate": 125.0,
+          "highestScore": "24",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 2,
+          "sixes": 4
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 201,
+          "overs": 776.4,
+          "wickets": 209,
+          "average": 25.23,
+          "economy": 6.79,
+          "strikeRate": 22.3,
+          "bestFigures": "5/19"
+        },
+        "previousSeason": {
+          "matches": 13,
+          "overs": 51.3,
+          "wickets": 17,
+          "average": 20.0,
+          "economy": 6.6,
+          "strikeRate": 18.18,
+          "bestFigures": "3/24"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 39,
+        "stumpings": 0,
+        "runOuts": 6
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2012\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/sunil-narine.jpg",
+    "imageSource": "CC BY 3.0",
+    "imageAttribution": "Kolkata Knight Riders - Official"
+  },
+  "andre-russell": {
+    "uniquePlayerId": "espn-276298",
+    "cricsheetId": "bbd41817",
+    "cricinfoId": "276298",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/276298.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Andre_Russell",
+    "dateOfBirth": "1988-04-29",
+    "age": 36,
+    "iplDebutSeason": 2012,
+    "previousFranchises": [
+      "Kolkata Knight Riders",
+      "Delhi Daredevils"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 139,
+          "innings": 114,
+          "runs": 2655,
+          "average": 28.24,
+          "strikeRate": 174.1,
+          "highestScore": "88*",
+          "fifties": 12,
+          "hundreds": 0,
+          "fours": 187,
+          "sixes": 223
+        },
+        "previousSeason": {
+          "matches": 13,
+          "innings": 10,
+          "runs": 167,
+          "average": 18.56,
+          "strikeRate": 163.73,
+          "highestScore": "57*",
+          "fifties": 1,
+          "hundreds": 0,
+          "fours": 16,
+          "sixes": 14
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 139,
+          "overs": 301.0,
+          "wickets": 123,
+          "average": 23.28,
+          "economy": 9.51,
+          "strikeRate": 14.68,
+          "bestFigures": "5/15"
+        },
+        "previousSeason": {
+          "matches": 13,
+          "overs": 18.1,
+          "wickets": 8,
+          "average": 27.12,
+          "economy": 11.94,
+          "strikeRate": 13.62,
+          "bestFigures": "2/21"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 41,
+        "stumpings": 0,
+        "runOuts": 4
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2012\u20132025) | Latest Season: IPL 2025",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/andre-russell.jpg",
+    "imageSource": "CC BY-SA 3.0",
+    "imageAttribution": "The Madras"
+  },
+  "glenn-maxwell": {
+    "uniquePlayerId": "espn-325026",
+    "cricsheetId": "b681e71e",
+    "cricinfoId": "325026",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/325026.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Glenn_Maxwell",
+    "dateOfBirth": "1988-10-14",
+    "age": 36,
+    "iplDebutSeason": 2012,
+    "previousFranchises": [
+      "Kings XI Punjab",
+      "Delhi Daredevils",
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru",
+      "Punjab Kings",
+      "Mumbai Indians"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 141,
+          "innings": 134,
+          "runs": 2820,
+          "average": 23.9,
+          "strikeRate": 155.12,
+          "highestScore": "95",
+          "fifties": 18,
+          "hundreds": 0,
+          "fours": 237,
+          "sixes": 161
+        },
+        "previousSeason": {
+          "matches": 7,
+          "innings": 6,
+          "runs": 48,
+          "average": 8.0,
+          "strikeRate": 97.96,
+          "highestScore": "30",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 5,
+          "sixes": 1
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 141,
+          "overs": 170.2,
+          "wickets": 41,
+          "average": 34.46,
+          "economy": 8.3,
+          "strikeRate": 24.93,
+          "bestFigures": "2/15"
+        },
+        "previousSeason": {
+          "matches": 7,
+          "overs": 13.0,
+          "wickets": 4,
+          "average": 27.5,
+          "economy": 8.46,
+          "strikeRate": 19.5,
+          "bestFigures": "1/5"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 52,
+        "stumpings": 0,
+        "runOuts": 7
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2012\u20132025) | Latest Season: IPL 2025",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/glenn-maxwell.jpg",
+    "imageSource": "CC BY-SA 2.0",
+    "imageAttribution": "paddynapper"
+  },
+  "sam-curran": {
+    "uniquePlayerId": "espn-662973",
+    "cricsheetId": "e94915e6",
+    "cricinfoId": "662973",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/662973.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Sam_Curran",
+    "dateOfBirth": "1998-06-03",
+    "age": 26,
+    "iplDebutSeason": 2019,
+    "previousFranchises": [
+      "Kings XI Punjab",
+      "Chennai Super Kings",
+      "Punjab Kings"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 64,
+          "innings": 53,
+          "runs": 997,
+          "average": 24.93,
+          "strikeRate": 136.39,
+          "highestScore": "88",
+          "fifties": 6,
+          "hundreds": 0,
+          "fours": 85,
+          "sixes": 41
+        },
+        "previousSeason": {
+          "matches": 5,
+          "innings": 5,
+          "runs": 114,
+          "average": 22.8,
+          "strikeRate": 135.71,
+          "highestScore": "88",
+          "fifties": 1,
+          "hundreds": 0,
+          "fours": 11,
+          "sixes": 4
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 64,
+          "overs": 208.5,
+          "wickets": 59,
+          "average": 34.46,
+          "economy": 9.74,
+          "strikeRate": 21.24,
+          "bestFigures": "4/11"
+        },
+        "previousSeason": {
+          "matches": 5,
+          "overs": 12.0,
+          "wickets": 1,
+          "average": 133.0,
+          "economy": 11.08,
+          "strikeRate": 72.0,
+          "bestFigures": "1/34"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 25,
+        "stumpings": 0,
+        "runOuts": 1
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2019\u20132025) | Latest Season: IPL 2025",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/sam-curran.jpg",
+    "imageSource": "CC BY 2.0",
+    "imageAttribution": "Number 10"
+  },
+  "marcus-stoinis": {
+    "uniquePlayerId": "espn-325012",
+    "cricsheetId": "d9273ee7",
+    "cricinfoId": "325012",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/325012.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Marcus_Stoinis",
+    "dateOfBirth": "1989-08-16",
+    "age": 35,
+    "iplDebutSeason": 2016,
+    "previousFranchises": [
+      "Kings XI Punjab",
+      "Royal Challengers Bangalore",
+      "Delhi Capitals",
+      "Lucknow Super Giants",
+      "Punjab Kings"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 123,
+          "innings": 108,
+          "runs": 2242,
+          "average": 28.74,
+          "strikeRate": 147.5,
+          "highestScore": "124*",
+          "fifties": 10,
+          "hundreds": 1,
+          "fours": 181,
+          "sixes": 117
+        },
+        "previousSeason": {
+          "matches": 13,
+          "innings": 9,
+          "runs": 216,
+          "average": 36.0,
+          "strikeRate": 180.0,
+          "highestScore": "62*",
+          "fifties": 1,
+          "hundreds": 0,
+          "fours": 23,
+          "sixes": 11
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 123,
+          "overs": 155.5,
+          "wickets": 46,
+          "average": 33.63,
+          "economy": 9.93,
+          "strikeRate": 20.33,
+          "bestFigures": "4/15"
+        },
+        "previousSeason": {
+          "matches": 13,
+          "overs": 7.5,
+          "wickets": 2,
+          "average": 49.0,
+          "economy": 12.51,
+          "strikeRate": 23.5,
+          "bestFigures": "1/26"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 26,
+        "stumpings": 0,
+        "runOuts": 4
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2016\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/marcus-stoinis.jpg",
+    "imageSource": "CC BY 2.0",
+    "imageAttribution": "www.davidmolloyphotography.com from Sydney, Australia"
+  },
+  "liam-livingstone": {
+    "uniquePlayerId": "espn-403902",
+    "cricsheetId": "50c6bc2b",
+    "cricinfoId": "403902",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/403902.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Liam_Livingstone",
+    "dateOfBirth": "1993-08-04",
+    "age": 31,
+    "iplDebutSeason": 2019,
+    "previousFranchises": [
+      "Rajasthan Royals",
+      "Punjab Kings",
+      "Royal Challengers Bengaluru",
+      "Sunrisers Hyderabad"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 51,
+          "innings": 49,
+          "runs": 1066,
+          "average": 25.38,
+          "strikeRate": 155.17,
+          "highestScore": "94",
+          "fifties": 7,
+          "hundreds": 0,
+          "fours": 70,
+          "sixes": 76
+        },
+        "previousSeason": {
+          "matches": 2,
+          "innings": 2,
+          "runs": 15,
+          "average": 7.5,
+          "strikeRate": 60.0,
+          "highestScore": "14",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 0,
+          "sixes": 1
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 51,
+          "overs": 52.0,
+          "wickets": 13,
+          "average": 36.08,
+          "economy": 9.02,
+          "strikeRate": 24.0,
+          "bestFigures": "3/27"
+        },
+        "previousSeason": {
+          "matches": 2,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 27,
+        "stumpings": 0,
+        "runOuts": 0
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2019\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "jasprit-bumrah": {
+    "uniquePlayerId": "espn-625383",
+    "cricsheetId": "462411b3",
+    "cricinfoId": "625383",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/625383.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Jasprit_Bumrah",
+    "dateOfBirth": "1993-12-06",
+    "age": 31,
+    "iplDebutSeason": 2013,
+    "previousFranchises": [
+      "Mumbai Indians"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 158,
+          "innings": 29,
+          "runs": 75,
+          "average": 10.71,
+          "strikeRate": 87.21,
+          "highestScore": "16*",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 6,
+          "sixes": 1
+        },
+        "previousSeason": {
+          "matches": 13,
+          "innings": 2,
+          "runs": 7,
+          "average": 7.0,
+          "strikeRate": 100.0,
+          "highestScore": "5*",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 1,
+          "sixes": 0
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 158,
+          "overs": 608.5,
+          "wickets": 190,
+          "average": 23.52,
+          "economy": 7.34,
+          "strikeRate": 19.23,
+          "bestFigures": "5/10"
+        },
+        "previousSeason": {
+          "matches": 13,
+          "overs": 49.0,
+          "wickets": 4,
+          "average": 102.5,
+          "economy": 8.37,
+          "strikeRate": 73.5,
+          "bestFigures": "1/15"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 19,
+        "stumpings": 0,
+        "runOuts": 4
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2013\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/jasprit-bumrah.jpg",
+    "imageSource": "GODL-India",
+    "imageAttribution": "Prime Minister's Office"
+  },
+  "mohammed-shami": {
+    "uniquePlayerId": "espn-481896",
+    "cricsheetId": "8cf9814c",
+    "cricinfoId": "481896",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/481896.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Mohammed_Shami",
+    "dateOfBirth": "1990-03-09",
+    "age": 35,
+    "iplDebutSeason": 2013,
+    "previousFranchises": [
+      "Delhi Daredevils",
+      "Kings XI Punjab",
+      "Punjab Kings",
+      "Gujarat Titans",
+      "Sunrisers Hyderabad",
+      "Lucknow Super Giants",
+      "Kolkata Knight Riders"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 132,
+          "innings": 34,
+          "runs": 115,
+          "average": 6.05,
+          "strikeRate": 103.6,
+          "highestScore": "21",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 9,
+          "sixes": 5
+        },
+        "previousSeason": {
+          "matches": 13,
+          "innings": 7,
+          "runs": 31,
+          "average": 6.2,
+          "strikeRate": 140.91,
+          "highestScore": "12*",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 2,
+          "sixes": 3
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 132,
+          "overs": 486.4,
+          "wickets": 145,
+          "average": 29.08,
+          "economy": 8.66,
+          "strikeRate": 20.14,
+          "bestFigures": "4/11"
+        },
+        "previousSeason": {
+          "matches": 13,
+          "overs": 51.0,
+          "wickets": 12,
+          "average": 38.25,
+          "economy": 9.0,
+          "strikeRate": 25.5,
+          "bestFigures": "2/9"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 24,
+        "stumpings": 0,
+        "runOuts": 10
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2013\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/mohammed-shami.jpg",
+    "imageSource": "CC BY-SA 2.0",
+    "imageAttribution": "NAPARAZZI"
+  },
+  "mohammed-siraj": {
+    "uniquePlayerId": "espn-940973",
+    "cricsheetId": "2f49c897",
+    "cricinfoId": "940973",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/940973.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Mohammed_Siraj",
+    "dateOfBirth": "1994-03-13",
+    "age": 31,
+    "iplDebutSeason": 2017,
+    "previousFranchises": [
+      "Sunrisers Hyderabad",
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru",
+      "Gujarat Titans"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 125,
+          "innings": 23,
+          "runs": 117,
+          "average": 10.64,
+          "strikeRate": 84.17,
+          "highestScore": "14*",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 11,
+          "sixes": 4
+        },
+        "previousSeason": {
+          "matches": 17,
+          "innings": 2,
+          "runs": 5,
+          "average": 2.5,
+          "strikeRate": 31.25,
+          "highestScore": "5",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 1,
+          "sixes": 0
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 125,
+          "overs": 445.2,
+          "wickets": 128,
+          "average": 30.55,
+          "economy": 8.78,
+          "strikeRate": 20.88,
+          "bestFigures": "4/17"
+        },
+        "previousSeason": {
+          "matches": 17,
+          "overs": 62.0,
+          "wickets": 19,
+          "average": 29.58,
+          "economy": 9.06,
+          "strikeRate": 19.58,
+          "bestFigures": "3/26"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 38,
+        "stumpings": 0,
+        "runOuts": 2
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2017\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/mohammed-siraj.jpg",
+    "imageSource": "GODL-India",
+    "imageAttribution": "Prime Minister's Office"
+  },
+  "arshdeep-singh": {
+    "uniquePlayerId": "espn-1125976",
+    "cricsheetId": "244048f6",
+    "cricinfoId": "1125976",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1125976.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Arshdeep_Singh",
+    "dateOfBirth": "1999-02-05",
+    "age": 26,
+    "iplDebutSeason": 2019,
+    "previousFranchises": [
+      "Kings XI Punjab",
+      "Punjab Kings"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 97,
+          "innings": 14,
+          "runs": 32,
+          "average": 5.33,
+          "strikeRate": 68.09,
+          "highestScore": "10*",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 4,
+          "sixes": 0
+        },
+        "previousSeason": {
+          "matches": 14,
+          "innings": 1,
+          "runs": 1,
+          "average": 1.0,
+          "strikeRate": 100.0,
+          "highestScore": "1*",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 0,
+          "sixes": 0
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 97,
+          "overs": 338.4,
+          "wickets": 111,
+          "average": 28.03,
+          "economy": 9.19,
+          "strikeRate": 18.31,
+          "bestFigures": "5/32"
+        },
+        "previousSeason": {
+          "matches": 14,
+          "overs": 53.0,
+          "wickets": 14,
+          "average": 38.64,
+          "economy": 10.21,
+          "strikeRate": 22.71,
+          "bestFigures": "3/22"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 20,
+        "stumpings": 0,
+        "runOuts": 4
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2019\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/arshdeep-singh.jpg",
+    "imageSource": "GODL-India",
+    "imageAttribution": "Prime Minister's Office"
+  },
+  "pat-cummins": {
+    "uniquePlayerId": "espn-489889",
+    "cricsheetId": "ded9240e",
+    "cricinfoId": "489889",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/489889.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Pat_Cummins",
+    "dateOfBirth": "1993-05-08",
+    "age": 31,
+    "iplDebutSeason": 2014,
+    "previousFranchises": [
+      "Delhi Daredevils",
+      "Kolkata Knight Riders",
+      "Sunrisers Hyderabad"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 80,
+          "innings": 51,
+          "runs": 642,
+          "average": 19.45,
+          "strikeRate": 152.49,
+          "highestScore": "66*",
+          "fifties": 3,
+          "hundreds": 0,
+          "fours": 40,
+          "sixes": 44
+        },
+        "previousSeason": {
+          "matches": 8,
+          "innings": 3,
+          "runs": 30,
+          "average": 10.0,
+          "strikeRate": 157.89,
+          "highestScore": "19",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 1,
+          "sixes": 3
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 80,
+          "overs": 301.3,
+          "wickets": 87,
+          "average": 30.8,
+          "economy": 8.89,
+          "strikeRate": 20.79,
+          "bestFigures": "4/34"
+        },
+        "previousSeason": {
+          "matches": 8,
+          "overs": 32.0,
+          "wickets": 8,
+          "average": 38.38,
+          "economy": 9.59,
+          "strikeRate": 24.0,
+          "bestFigures": "3/28"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 22,
+        "stumpings": 0,
+        "runOuts": 2
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2014\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/pat-cummins.jpg",
+    "imageSource": "CC BY-SA 4.0",
+    "imageAttribution": "SirWellsy99"
+  },
+  "mitchell-starc": {
+    "uniquePlayerId": "espn-311592",
+    "cricsheetId": "3fb19989",
+    "cricinfoId": "311592",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/311592.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Mitchell_Starc",
+    "dateOfBirth": "1990-01-30",
+    "age": 35,
+    "iplDebutSeason": 2014,
+    "previousFranchises": [
+      "Kolkata Knight Riders",
+      "Delhi Capitals",
+      "Royal Challengers Bangalore"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 58,
+          "innings": 22,
+          "runs": 111,
+          "average": 9.25,
+          "strikeRate": 91.74,
+          "highestScore": "29",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 11,
+          "sixes": 0
+        },
+        "previousSeason": {
+          "matches": 6,
+          "innings": 1,
+          "runs": 0,
+          "average": 0.0,
+          "strikeRate": 0.0,
+          "highestScore": "0",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 0,
+          "sixes": 0
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 58,
+          "overs": 199.2,
+          "wickets": 76,
+          "average": 23.17,
+          "economy": 8.83,
+          "strikeRate": 15.74,
+          "bestFigures": "5/35"
+        },
+        "previousSeason": {
+          "matches": 6,
+          "overs": 22.0,
+          "wickets": 11,
+          "average": 20.36,
+          "economy": 10.18,
+          "strikeRate": 12.0,
+          "bestFigures": "4/40"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 33,
+        "stumpings": 0,
+        "runOuts": 4
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2014\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/mitchell-starc.jpg",
+    "imageSource": "CC BY-SA 4.0",
+    "imageAttribution": "EGilham"
+  },
+  "trent-boult": {
+    "uniquePlayerId": "espn-277912",
+    "cricsheetId": "a818c1be",
+    "cricinfoId": "277912",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/277912.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Trent_Boult",
+    "dateOfBirth": "1989-07-22",
+    "age": 35,
+    "iplDebutSeason": 2015,
+    "previousFranchises": [
+      "Kolkata Knight Riders",
+      "Delhi Daredevils",
+      "Delhi Capitals",
+      "Mumbai Indians",
+      "Rajasthan Royals",
+      "Sunrisers Hyderabad"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 124,
+          "innings": 26,
+          "runs": 93,
+          "average": 9.3,
+          "strikeRate": 109.41,
+          "highestScore": "17*",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 5,
+          "sixes": 4
+        },
+        "previousSeason": {
+          "matches": 5,
+          "innings": 2,
+          "runs": 8,
+          "average": 8.0,
+          "strikeRate": 200.0,
+          "highestScore": "7*",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 0,
+          "sixes": 1
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 124,
+          "overs": 464.0,
+          "wickets": 145,
+          "average": 27.24,
+          "economy": 8.51,
+          "strikeRate": 19.2,
+          "bestFigures": "4/18"
+        },
+        "previousSeason": {
+          "matches": 5,
+          "overs": 16.1,
+          "wickets": 2,
+          "average": 94.0,
+          "economy": 11.63,
+          "strikeRate": 48.5,
+          "bestFigures": "1/41"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 36,
+        "stumpings": 0,
+        "runOuts": 3
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2015\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/trent-boult.jpg",
+    "imageSource": "CC BY-SA 4.0",
+    "imageAttribution": "YellowMonkey/Blnguyen"
+  },
+  "kagiso-rabada": {
+    "uniquePlayerId": "espn-550215",
+    "cricsheetId": "e62dd25d",
+    "cricinfoId": "550215",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/550215.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Kagiso_Rabada",
+    "dateOfBirth": "1995-05-25",
+    "age": 29,
+    "iplDebutSeason": 2017,
+    "previousFranchises": [
+      "Delhi Daredevils",
+      "Delhi Capitals",
+      "Punjab Kings",
+      "Gujarat Titans"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 101,
+          "innings": 34,
+          "runs": 262,
+          "average": 13.79,
+          "strikeRate": 109.62,
+          "highestScore": "44",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 21,
+          "sixes": 11
+        },
+        "previousSeason": {
+          "matches": 17,
+          "innings": 4,
+          "runs": 47,
+          "average": 23.5,
+          "strikeRate": 123.68,
+          "highestScore": "23*",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 5,
+          "sixes": 2
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 101,
+          "overs": 383.1,
+          "wickets": 151,
+          "average": 22.3,
+          "economy": 8.79,
+          "strikeRate": 15.23,
+          "bestFigures": "4/21"
+        },
+        "previousSeason": {
+          "matches": 17,
+          "overs": 64.4,
+          "wickets": 29,
+          "average": 21.59,
+          "economy": 9.68,
+          "strikeRate": 13.38,
+          "bestFigures": "3/25"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 37,
+        "stumpings": 0,
+        "runOuts": 3
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2017\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/kagiso-rabada.jpg",
+    "imageSource": "CC BY-SA 4.0",
+    "imageAttribution": "Blue Square Thing"
+  },
+  "rashid-khan": {
+    "uniquePlayerId": "espn-793463",
+    "cricsheetId": "5f547c8b",
+    "cricinfoId": "793463",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/793463.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Rashid_Khan",
+    "dateOfBirth": "1998-09-20",
+    "age": 26,
+    "iplDebutSeason": 2017,
+    "previousFranchises": [
+      "Sunrisers Hyderabad",
+      "Gujarat Titans"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 153,
+          "innings": 72,
+          "runs": 635,
+          "average": 13.8,
+          "strikeRate": 156.4,
+          "highestScore": "79*",
+          "fifties": 1,
+          "hundreds": 0,
+          "fours": 45,
+          "sixes": 43
+        },
+        "previousSeason": {
+          "matches": 17,
+          "innings": 6,
+          "runs": 50,
+          "average": 12.5,
+          "strikeRate": 121.95,
+          "highestScore": "24",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 4,
+          "sixes": 2
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 153,
+          "overs": 590.3,
+          "wickets": 179,
+          "average": 24.01,
+          "economy": 7.28,
+          "strikeRate": 19.79,
+          "bestFigures": "4/24"
+        },
+        "previousSeason": {
+          "matches": 17,
+          "overs": 56.5,
+          "wickets": 21,
+          "average": 24.57,
+          "economy": 9.08,
+          "strikeRate": 16.24,
+          "bestFigures": "4/33"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 53,
+        "stumpings": 0,
+        "runOuts": 6
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2017\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/rashid-khan.jpg",
+    "imageSource": "CC BY 3.0",
+    "imageAttribution": "Afghanistan Cricket Board"
+  },
+  "kuldeep-yadav": {
+    "uniquePlayerId": "espn-559235",
+    "cricsheetId": "8d2c70ad",
+    "cricinfoId": "559235",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/559235.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Kuldeep_Yadav",
+    "dateOfBirth": "1994-12-14",
+    "age": 30,
+    "iplDebutSeason": 2016,
+    "previousFranchises": [
+      "Kolkata Knight Riders",
+      "Delhi Capitals"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 111,
+          "innings": 41,
+          "runs": 210,
+          "average": 12.35,
+          "strikeRate": 83.0,
+          "highestScore": "35*",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 18,
+          "sixes": 3
+        },
+        "previousSeason": {
+          "matches": 12,
+          "innings": 4,
+          "runs": 9,
+          "average": 3.0,
+          "strikeRate": 42.86,
+          "highestScore": "4",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 0,
+          "sixes": 0
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 111,
+          "overs": 381.0,
+          "wickets": 112,
+          "average": 28.21,
+          "economy": 8.29,
+          "strikeRate": 20.41,
+          "bestFigures": "4/14"
+        },
+        "previousSeason": {
+          "matches": 12,
+          "overs": 37.0,
+          "wickets": 10,
+          "average": 38.1,
+          "economy": 10.3,
+          "strikeRate": 22.2,
+          "bestFigures": "3/29"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 22,
+        "stumpings": 0,
+        "runOuts": 3
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2016\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/kuldeep-yadav.jpg",
+    "imageSource": "GODL-India",
+    "imageAttribution": "Prime Minister's Office"
+  },
+  "yuzvendra-chahal": {
+    "uniquePlayerId": "espn-430246",
+    "cricsheetId": "57ee1fde",
+    "cricinfoId": "430246",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/430246.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Yuzvendra_Chahal",
+    "dateOfBirth": "1990-07-23",
+    "age": 34,
+    "iplDebutSeason": 2013,
+    "previousFranchises": [
+      "Royal Challengers Bangalore",
+      "Rajasthan Royals",
+      "Punjab Kings",
+      "Mumbai Indians"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 189,
+          "innings": 17,
+          "runs": 37,
+          "average": 5.29,
+          "strikeRate": 43.02,
+          "highestScore": "8*",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 0,
+          "sixes": 0
+        },
+        "previousSeason": {
+          "matches": 14,
+          "innings": 0,
+          "runs": 0,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 0,
+          "sixes": 0
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 189,
+          "overs": 672.5,
+          "wickets": 233,
+          "average": 23.25,
+          "economy": 8.05,
+          "strikeRate": 17.33,
+          "bestFigures": "5/40"
+        },
+        "previousSeason": {
+          "matches": 14,
+          "overs": 41.0,
+          "wickets": 12,
+          "average": 32.08,
+          "economy": 9.39,
+          "strikeRate": 20.5,
+          "bestFigures": "3/36"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 35,
+        "stumpings": 0,
+        "runOuts": 5
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2013\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/yuzvendra-chahal.jpg",
+    "imageSource": "GODL-India",
+    "imageAttribution": "Prime Minister's Office"
+  },
+  "ravichandran-ashwin": {
+    "uniquePlayerId": "espn-26421",
+    "cricsheetId": "495d42a5",
+    "cricinfoId": "26421",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/26421.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin",
+    "dateOfBirth": "1986-09-17",
+    "age": 38,
+    "iplDebutSeason": 2009,
+    "previousFranchises": [
+      "Kings XI Punjab",
+      "Delhi Capitals",
+      "Rajasthan Royals",
+      "Chennai Super Kings",
+      "Rising Pune Supergiants"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 219,
+          "innings": 93,
+          "runs": 833,
+          "average": 13.22,
+          "strikeRate": 118.16,
+          "highestScore": "50",
+          "fifties": 1,
+          "hundreds": 0,
+          "fours": 64,
+          "sixes": 29
+        },
+        "previousSeason": {
+          "matches": 9,
+          "innings": 4,
+          "runs": 33,
+          "average": 8.25,
+          "strikeRate": 110.0,
+          "highestScore": "13",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 3,
+          "sixes": 1
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 219,
+          "overs": 785.0,
+          "wickets": 187,
+          "average": 30.22,
+          "economy": 7.2,
+          "strikeRate": 25.19,
+          "bestFigures": "4/34"
+        },
+        "previousSeason": {
+          "matches": 9,
+          "overs": 31.0,
+          "wickets": 7,
+          "average": 40.43,
+          "economy": 9.13,
+          "strikeRate": 26.57,
+          "bestFigures": "2/41"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 51,
+        "stumpings": 0,
+        "runOuts": 9
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2009\u20132025) | Latest Season: IPL 2025",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/ravichandran-ashwin.jpg",
+    "imageSource": "CC BY-SA 3.0",
+    "imageAttribution": "Dee03"
+  },
+  "varun-chakaravarthy": {
+    "uniquePlayerId": "espn-1108375",
+    "cricsheetId": "5b7ab5a9",
+    "cricinfoId": "1108375",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1108375.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Varun_Chakravarthy",
+    "dateOfBirth": "1991-08-29",
+    "age": 33,
+    "iplDebutSeason": 2019,
+    "previousFranchises": [
+      "Kings XI Punjab",
+      "Kolkata Knight Riders"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 94,
+          "innings": 13,
+          "runs": 31,
+          "average": 5.17,
+          "strikeRate": 58.49,
+          "highestScore": "10*",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 3,
+          "sixes": 0
+        },
+        "previousSeason": {
+          "matches": 11,
+          "innings": 2,
+          "runs": 5,
+          "average": 2.5,
+          "strikeRate": 83.33,
+          "highestScore": "5",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 1,
+          "sixes": 0
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 94,
+          "overs": 355.4,
+          "wickets": 111,
+          "average": 24.73,
+          "economy": 7.72,
+          "strikeRate": 19.23,
+          "bestFigures": "5/20"
+        },
+        "previousSeason": {
+          "matches": 11,
+          "overs": 41.0,
+          "wickets": 11,
+          "average": 32.73,
+          "economy": 8.78,
+          "strikeRate": 22.36,
+          "bestFigures": "3/14"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 18,
+        "stumpings": 0,
+        "runOuts": 4
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2019\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "matheesha-pathirana": {
+    "uniquePlayerId": "espn-1194795",
+    "cricsheetId": "64839cb3",
+    "cricinfoId": "1194795",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1194795.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Matheesha_Pathirana",
+    "dateOfBirth": "2002-12-18",
+    "age": 22,
+    "iplDebutSeason": 2022,
+    "previousFranchises": [
+      "Chennai Super Kings",
+      "Kolkata Knight Riders"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 33,
+          "innings": 0,
+          "runs": 0,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 0,
+          "sixes": 0
+        },
+        "previousSeason": {
+          "matches": 1,
+          "innings": 0,
+          "runs": 0,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 0,
+          "sixes": 0
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 33,
+          "overs": 118.2,
+          "wickets": 47,
+          "average": 21.81,
+          "economy": 8.66,
+          "strikeRate": 15.11,
+          "bestFigures": "4/28"
+        },
+        "previousSeason": {
+          "matches": 1,
+          "overs": 1.2,
+          "wickets": 0,
+          "average": null,
+          "economy": 6.75,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 9,
+        "stumpings": 0,
+        "runOuts": 0
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2022\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "shivam-dube": {
+    "uniquePlayerId": "espn-714451",
+    "cricsheetId": "a4e37e47",
+    "cricinfoId": "714451",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/714451.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Shivam_Dube",
+    "dateOfBirth": "1993-06-26",
+    "age": 31,
+    "iplDebutSeason": 2019,
+    "previousFranchises": [
+      "Royal Challengers Bangalore",
+      "Rajasthan Royals",
+      "Chennai Super Kings"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 92,
+          "innings": 87,
+          "runs": 2129,
+          "average": 31.31,
+          "strikeRate": 145.42,
+          "highestScore": "95*",
+          "fifties": 10,
+          "hundreds": 0,
+          "fours": 132,
+          "sixes": 137
+        },
+        "previousSeason": {
+          "matches": 13,
+          "innings": 12,
+          "runs": 270,
+          "average": 38.57,
+          "strikeRate": 158.82,
+          "highestScore": "47",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 24,
+          "sixes": 15
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 92,
+          "overs": 25.4,
+          "wickets": 6,
+          "average": 46.17,
+          "economy": 10.79,
+          "strikeRate": 25.67,
+          "bestFigures": "2/15"
+        },
+        "previousSeason": {
+          "matches": 13,
+          "overs": 5.0,
+          "wickets": 1,
+          "average": 64.0,
+          "economy": 12.8,
+          "strikeRate": 30.0,
+          "bestFigures": "1/30"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 27,
+        "stumpings": 0,
+        "runOuts": 0
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2019\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/shivam-dube.jpg",
+    "imageSource": "GODL-India",
+    "imageAttribution": "Prime Minister's Office"
+  },
+  "tristan-stubbs": {
+    "uniquePlayerId": "espn-595978",
+    "cricsheetId": "85b3fab2",
+    "cricinfoId": "595978",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/595978.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Tristan_Stubbs",
+    "dateOfBirth": "2000-08-14",
+    "age": 24,
+    "iplDebutSeason": 2022,
+    "previousFranchises": [
+      "Mumbai Indians",
+      "Delhi Capitals"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 47,
+          "innings": 43,
+          "runs": 986,
+          "average": 39.44,
+          "strikeRate": 151.93,
+          "highestScore": "71*",
+          "fifties": 5,
+          "hundreds": 0,
+          "fours": 69,
+          "sixes": 47
+        },
+        "previousSeason": {
+          "matches": 14,
+          "innings": 13,
+          "runs": 275,
+          "average": 34.38,
+          "strikeRate": 127.31,
+          "highestScore": "60*",
+          "fifties": 2,
+          "hundreds": 0,
+          "fours": 18,
+          "sixes": 9
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 47,
+          "overs": 6.0,
+          "wickets": 4,
+          "average": 17.25,
+          "economy": 11.5,
+          "strikeRate": 9.0,
+          "bestFigures": "2/11"
+        },
+        "previousSeason": {
+          "matches": 14,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 24,
+        "stumpings": 1,
+        "runOuts": 1
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2022\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "abishek-porel": {
+    "uniquePlayerId": "espn-1277545",
+    "cricsheetId": "ad3b6e95",
+    "cricinfoId": "1277545",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1277545.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Abishek_Porel",
+    "dateOfBirth": "2002-10-17",
+    "age": 22,
+    "iplDebutSeason": 2023,
+    "previousFranchises": [
+      "Delhi Capitals"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 36,
+          "innings": 33,
+          "runs": 769,
+          "average": 25.63,
+          "strikeRate": 145.37,
+          "highestScore": "65",
+          "fifties": 4,
+          "hundreds": 0,
+          "fours": 80,
+          "sixes": 28
+        },
+        "previousSeason": {
+          "matches": 4,
+          "innings": 4,
+          "runs": 108,
+          "average": 27.0,
+          "strikeRate": 122.73,
+          "highestScore": "51",
+          "fifties": 1,
+          "hundreds": 0,
+          "fours": 15,
+          "sixes": 1
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 36,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 4,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 9,
+        "stumpings": 0,
+        "runOuts": 3
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2023\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "sai-sudharsan": {
+    "uniquePlayerId": "espn-1151288",
+    "cricsheetId": "d5130a30",
+    "cricinfoId": "1151288",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1151288.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Sai_Sudharsan",
+    "dateOfBirth": "2000-10-15",
+    "age": 24,
+    "iplDebutSeason": 2022,
+    "previousFranchises": [
+      "Gujarat Titans"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 57,
+          "innings": 57,
+          "runs": 2515,
+          "average": 48.37,
+          "strikeRate": 149.17,
+          "highestScore": "108*",
+          "fifties": 20,
+          "hundreds": 3,
+          "fours": 258,
+          "sixes": 82
+        },
+        "previousSeason": {
+          "matches": 17,
+          "innings": 17,
+          "runs": 722,
+          "average": 45.12,
+          "strikeRate": 157.99,
+          "highestScore": "100",
+          "fifties": 8,
+          "hundreds": 1,
+          "fours": 75,
+          "sixes": 30
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 57,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 17,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 14,
+        "stumpings": 0,
+        "runOuts": 2
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2022\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "rahul-tewatia": {
+    "uniquePlayerId": "espn-423838",
+    "cricsheetId": "39a2dfa8",
+    "cricinfoId": "423838",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/423838.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Rahul_Tewatia",
+    "dateOfBirth": "1993-05-20",
+    "age": 31,
+    "iplDebutSeason": 2014,
+    "previousFranchises": [
+      "Kings XI Punjab",
+      "Delhi Daredevils",
+      "Delhi Capitals",
+      "Rajasthan Royals",
+      "Gujarat Titans"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 124,
+          "innings": 91,
+          "runs": 1302,
+          "average": 24.11,
+          "strikeRate": 138.07,
+          "highestScore": "68",
+          "fifties": 2,
+          "hundreds": 0,
+          "fours": 110,
+          "sixes": 62
+        },
+        "previousSeason": {
+          "matches": 16,
+          "innings": 15,
+          "runs": 190,
+          "average": 27.14,
+          "strikeRate": 143.94,
+          "highestScore": "68",
+          "fifties": 1,
+          "hundreds": 0,
+          "fours": 20,
+          "sixes": 8
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 124,
+          "overs": 140.3,
+          "wickets": 32,
+          "average": 34.72,
+          "economy": 7.91,
+          "strikeRate": 26.34,
+          "bestFigures": "3/18"
+        },
+        "previousSeason": {
+          "matches": 16,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 47,
+        "stumpings": 0,
+        "runOuts": 2
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2014\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "shahrukh-khan": {
+    "uniquePlayerId": "espn-719719",
+    "cricsheetId": "7dcb9bc9",
+    "cricinfoId": "719719",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/719719.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Shahrukh_Khan_(cricketer)",
+    "dateOfBirth": "1995-05-27",
+    "age": 29,
+    "iplDebutSeason": 2021,
+    "previousFranchises": [
+      "Punjab Kings",
+      "Gujarat Titans"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 64,
+          "innings": 53,
+          "runs": 775,
+          "average": 20.39,
+          "strikeRate": 147.9,
+          "highestScore": "58",
+          "fifties": 2,
+          "hundreds": 0,
+          "fours": 49,
+          "sixes": 52
+        },
+        "previousSeason": {
+          "matches": 9,
+          "innings": 5,
+          "runs": 43,
+          "average": 10.75,
+          "strikeRate": 130.3,
+          "highestScore": "17",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 3,
+          "sixes": 2
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 64,
+          "overs": 3.0,
+          "wickets": 1,
+          "average": 28.0,
+          "economy": 9.33,
+          "strikeRate": 18.0,
+          "bestFigures": "1/13"
+        },
+        "previousSeason": {
+          "matches": 9,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 28,
+        "stumpings": 0,
+        "runOuts": 1
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2021\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/shahrukh-khan.jpg",
+    "imageSource": "CC BY-SA 4.0",
+    "imageAttribution": "Dee03"
+  },
+  "harshit-rana": {
+    "uniquePlayerId": "espn-1312645",
+    "cricsheetId": "77b1aa15",
+    "cricinfoId": "1312645",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1312645.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Harshit_Rana",
+    "dateOfBirth": "2001-12-22",
+    "age": 23,
+    "iplDebutSeason": 2022,
+    "previousFranchises": [
+      "Kolkata Knight Riders"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 33,
+          "innings": 10,
+          "runs": 59,
+          "average": 9.83,
+          "strikeRate": 105.36,
+          "highestScore": "34",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 5,
+          "sixes": 3
+        },
+        "previousSeason": {
+          "matches": 13,
+          "innings": 7,
+          "runs": 57,
+          "average": 14.25,
+          "strikeRate": 107.55,
+          "highestScore": "34",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 5,
+          "sixes": 3
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 33,
+          "overs": 108.1,
+          "wickets": 40,
+          "average": 25.73,
+          "economy": 9.51,
+          "strikeRate": 16.23,
+          "bestFigures": "3/24"
+        },
+        "previousSeason": {
+          "matches": 13,
+          "overs": 44.0,
+          "wickets": 15,
+          "average": 29.87,
+          "economy": 10.18,
+          "strikeRate": 17.6,
+          "bestFigures": "3/25"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 12,
+        "stumpings": 0,
+        "runOuts": 0
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2022\u20132025) | Latest Season: IPL 2025",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "ramandeep-singh": {
+    "uniquePlayerId": "espn-1079470",
+    "cricsheetId": "be24ead0",
+    "cricinfoId": "1079470",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1079470.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramandeep_Singh_(cricketer)",
+    "dateOfBirth": "1997-04-13",
+    "age": 27,
+    "iplDebutSeason": 2022,
+    "previousFranchises": [
+      "Mumbai Indians",
+      "Kolkata Knight Riders"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 38,
+          "innings": 26,
+          "runs": 299,
+          "average": 18.69,
+          "strikeRate": 145.85,
+          "highestScore": "35",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 17,
+          "sixes": 19
+        },
+        "previousSeason": {
+          "matches": 8,
+          "innings": 6,
+          "runs": 82,
+          "average": 16.4,
+          "strikeRate": 120.59,
+          "highestScore": "35",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 8,
+          "sixes": 2
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 38,
+          "overs": 9.2,
+          "wickets": 7,
+          "average": 13.43,
+          "economy": 10.07,
+          "strikeRate": 8.0,
+          "bestFigures": "3/20"
+        },
+        "previousSeason": {
+          "matches": 8,
+          "overs": 2.4,
+          "wickets": 1,
+          "average": 31.0,
+          "economy": 11.62,
+          "strikeRate": 16.0,
+          "bestFigures": "1/5"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 22,
+        "stumpings": 0,
+        "runOuts": 2
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2022\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "ravi-bishnoi": {
+    "uniquePlayerId": "espn-1175441",
+    "cricsheetId": "df064e1a",
+    "cricinfoId": "1175441",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1175441.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ravi_Bishnoi",
+    "dateOfBirth": "2000-09-05",
+    "age": 24,
+    "iplDebutSeason": 2020,
+    "previousFranchises": [
+      "Kings XI Punjab",
+      "Punjab Kings",
+      "Lucknow Super Giants",
+      "Rajasthan Royals"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 86,
+          "innings": 18,
+          "runs": 45,
+          "average": 3.75,
+          "strikeRate": 65.22,
+          "highestScore": "13",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 2,
+          "sixes": 2
+        },
+        "previousSeason": {
+          "matches": 9,
+          "innings": 2,
+          "runs": 0,
+          "average": 0.0,
+          "strikeRate": 0.0,
+          "highestScore": "0",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 0,
+          "sixes": 0
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 86,
+          "overs": 298.1,
+          "wickets": 83,
+          "average": 30.05,
+          "economy": 8.36,
+          "strikeRate": 21.55,
+          "bestFigures": "4/41"
+        },
+        "previousSeason": {
+          "matches": 9,
+          "overs": 26.0,
+          "wickets": 11,
+          "average": 23.36,
+          "economy": 9.88,
+          "strikeRate": 14.18,
+          "bestFigures": "4/41"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 31,
+        "stumpings": 0,
+        "runOuts": 4
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2020\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "mayank-yadav": {
+    "uniquePlayerId": "espn-1292563",
+    "cricsheetId": "b1ad996b",
+    "cricinfoId": "1292563",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1292563.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Mayank_Yadav",
+    "dateOfBirth": "2002-06-17",
+    "age": 22,
+    "iplDebutSeason": 2024,
+    "previousFranchises": [
+      "Lucknow Super Giants"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 10,
+          "innings": 1,
+          "runs": 5,
+          "average": 5.0,
+          "strikeRate": 100.0,
+          "highestScore": "5",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 1,
+          "sixes": 0
+        },
+        "previousSeason": {
+          "matches": 4,
+          "innings": 1,
+          "runs": 5,
+          "average": 5.0,
+          "strikeRate": 100.0,
+          "highestScore": "5",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 1,
+          "sixes": 0
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 10,
+          "overs": 36.1,
+          "wickets": 9,
+          "average": 40.78,
+          "economy": 10.15,
+          "strikeRate": 24.11,
+          "bestFigures": "3/14"
+        },
+        "previousSeason": {
+          "matches": 4,
+          "overs": 16.0,
+          "wickets": 0,
+          "average": null,
+          "economy": 11.38,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 3,
+        "stumpings": 0,
+        "runOuts": 0
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2024\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "mohsin-khan": {
+    "uniquePlayerId": "espn-1132005",
+    "cricsheetId": "c33d8116",
+    "cricinfoId": "1132005",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1132005.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Mohsin_Khan_(Indian_cricketer)",
+    "dateOfBirth": "1998-07-15",
+    "age": 26,
+    "iplDebutSeason": 2022,
+    "previousFranchises": [
+      "Lucknow Super Giants"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 31,
+          "innings": 7,
+          "runs": 25,
+          "average": 5.0,
+          "strikeRate": 89.29,
+          "highestScore": "13*",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 2,
+          "sixes": 1
+        },
+        "previousSeason": {
+          "matches": 7,
+          "innings": 2,
+          "runs": 0,
+          "average": 0.0,
+          "strikeRate": 0.0,
+          "highestScore": "0",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 0,
+          "sixes": 0
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 31,
+          "overs": 109.0,
+          "wickets": 38,
+          "average": 24.13,
+          "economy": 8.41,
+          "strikeRate": 17.21,
+          "bestFigures": "5/23"
+        },
+        "previousSeason": {
+          "matches": 7,
+          "overs": 28.0,
+          "wickets": 11,
+          "average": 20.73,
+          "economy": 8.14,
+          "strikeRate": 15.27,
+          "bestFigures": "5/23"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 4,
+        "stumpings": 0,
+        "runOuts": 0
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2022\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "ayush-badoni": {
+    "uniquePlayerId": "espn-1151270",
+    "cricsheetId": "872b03f7",
+    "cricinfoId": "1151270",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1151270.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ayush_Badoni",
+    "dateOfBirth": "1999-12-03",
+    "age": 25,
+    "iplDebutSeason": 2022,
+    "previousFranchises": [
+      "Lucknow Super Giants"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 66,
+          "innings": 56,
+          "runs": 1178,
+          "average": 25.61,
+          "strikeRate": 140.91,
+          "highestScore": "74",
+          "fifties": 7,
+          "hundreds": 0,
+          "fours": 96,
+          "sixes": 47
+        },
+        "previousSeason": {
+          "matches": 10,
+          "innings": 10,
+          "runs": 215,
+          "average": 21.5,
+          "strikeRate": 152.48,
+          "highestScore": "54",
+          "fifties": 1,
+          "hundreds": 0,
+          "fours": 23,
+          "sixes": 9
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 66,
+          "overs": 6.5,
+          "wickets": 4,
+          "average": 15.75,
+          "economy": 9.22,
+          "strikeRate": 10.25,
+          "bestFigures": "2/4"
+        },
+        "previousSeason": {
+          "matches": 10,
+          "overs": 1.0,
+          "wickets": 0,
+          "average": null,
+          "economy": 14.0,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 19,
+        "stumpings": 0,
+        "runOuts": 2
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2022\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "tilak-varma": {
+    "uniquePlayerId": "espn-1170265",
+    "cricsheetId": "b0482a1d",
+    "cricinfoId": "1170265",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1170265.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Tilak_Varma",
+    "dateOfBirth": "2002-11-08",
+    "age": 22,
+    "iplDebutSeason": 2022,
+    "previousFranchises": [
+      "Mumbai Indians"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 68,
+          "innings": 65,
+          "runs": 1858,
+          "average": 35.73,
+          "strikeRate": 144.7,
+          "highestScore": "101*",
+          "fifties": 10,
+          "hundreds": 1,
+          "fours": 143,
+          "sixes": 91
+        },
+        "previousSeason": {
+          "matches": 14,
+          "innings": 14,
+          "runs": 359,
+          "average": 29.92,
+          "strikeRate": 145.93,
+          "highestScore": "101*",
+          "fifties": 2,
+          "hundreds": 1,
+          "fours": 30,
+          "sixes": 17
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 68,
+          "overs": 3.4,
+          "wickets": 0,
+          "average": null,
+          "economy": 7.64,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 14,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 44,
+        "stumpings": 0,
+        "runOuts": 4
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2022\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/tilak-varma.jpg",
+    "imageSource": "CC BY 4.0",
+    "imageAttribution": "Buchi Babu Sana"
+  },
+  "shashank-singh": {
+    "uniquePlayerId": "espn-377534",
+    "cricsheetId": "26989d80",
+    "cricinfoId": "377534",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/377534.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Shashank_Singh",
+    "dateOfBirth": "1991-11-21",
+    "age": 33,
+    "iplDebutSeason": 2022,
+    "previousFranchises": [
+      "Sunrisers Hyderabad",
+      "Punjab Kings"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 54,
+          "innings": 42,
+          "runs": 905,
+          "average": 36.2,
+          "strikeRate": 161.61,
+          "highestScore": "68*",
+          "fifties": 6,
+          "hundreds": 0,
+          "fours": 67,
+          "sixes": 51
+        },
+        "previousSeason": {
+          "matches": 12,
+          "innings": 9,
+          "runs": 132,
+          "average": 22.0,
+          "strikeRate": 188.57,
+          "highestScore": "56",
+          "fifties": 1,
+          "hundreds": 0,
+          "fours": 11,
+          "sixes": 8
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 54,
+          "overs": 15.0,
+          "wickets": 5,
+          "average": 28.0,
+          "economy": 9.33,
+          "strikeRate": 18.0,
+          "bestFigures": "2/20"
+        },
+        "previousSeason": {
+          "matches": 12,
+          "overs": 10.0,
+          "wickets": 4,
+          "average": 22.0,
+          "economy": 8.8,
+          "strikeRate": 15.0,
+          "bestFigures": "2/20"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 18,
+        "stumpings": 0,
+        "runOuts": 1
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2022\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "prabhsimran-singh": {
+    "uniquePlayerId": "espn-1161024",
+    "cricsheetId": "9418198b",
+    "cricinfoId": "1161024",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1161024.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Prabhsimran_Singh",
+    "dateOfBirth": "2000-08-10",
+    "age": 24,
+    "iplDebutSeason": 2019,
+    "previousFranchises": [
+      "Kings XI Punjab",
+      "Punjab Kings"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 66,
+          "innings": 65,
+          "runs": 1865,
+          "average": 29.6,
+          "strikeRate": 156.85,
+          "highestScore": "103",
+          "fifties": 14,
+          "hundreds": 1,
+          "fours": 196,
+          "sixes": 94
+        },
+        "previousSeason": {
+          "matches": 14,
+          "innings": 13,
+          "runs": 510,
+          "average": 42.5,
+          "strikeRate": 168.87,
+          "highestScore": "80*",
+          "fifties": 6,
+          "hundreds": 0,
+          "fours": 55,
+          "sixes": 23
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 66,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 14,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 13,
+        "stumpings": 2,
+        "runOuts": 1
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2019\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "riyan-parag": {
+    "uniquePlayerId": "espn-1079434",
+    "cricsheetId": "04a418e8",
+    "cricinfoId": "1079434",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1079434.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Riyan_Parag",
+    "dateOfBirth": "2001-10-11",
+    "age": 23,
+    "iplDebutSeason": 2019,
+    "previousFranchises": [
+      "Rajasthan Royals"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 97,
+          "innings": 86,
+          "runs": 1879,
+          "average": 25.74,
+          "strikeRate": 144.32,
+          "highestScore": "95",
+          "fifties": 9,
+          "hundreds": 0,
+          "fours": 136,
+          "sixes": 108
+        },
+        "previousSeason": {
+          "matches": 14,
+          "innings": 14,
+          "runs": 309,
+          "average": 23.77,
+          "strikeRate": 157.65,
+          "highestScore": "90",
+          "fifties": 2,
+          "hundreds": 0,
+          "fours": 24,
+          "sixes": 21
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 97,
+          "overs": 53.1,
+          "wickets": 9,
+          "average": 57.22,
+          "economy": 9.69,
+          "strikeRate": 35.44,
+          "bestFigures": "1/5"
+        },
+        "previousSeason": {
+          "matches": 14,
+          "overs": 4.0,
+          "wickets": 2,
+          "average": 19.0,
+          "economy": 9.5,
+          "strikeRate": 12.0,
+          "bestFigures": "1/5"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 49,
+        "stumpings": 0,
+        "runOuts": 3
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2019\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "dhruv-jurel": {
+    "uniquePlayerId": "espn-1175488",
+    "cricsheetId": "bcf325d2",
+    "cricinfoId": "1175488",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1175488.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Dhruv_Jurel",
+    "dateOfBirth": "2001-01-21",
+    "age": 24,
+    "iplDebutSeason": 2023,
+    "previousFranchises": [
+      "Rajasthan Royals"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 57,
+          "innings": 51,
+          "runs": 1195,
+          "average": 31.45,
+          "strikeRate": 154.19,
+          "highestScore": "81*",
+          "fifties": 10,
+          "hundreds": 0,
+          "fours": 98,
+          "sixes": 62
+        },
+        "previousSeason": {
+          "matches": 16,
+          "innings": 16,
+          "runs": 515,
+          "average": 36.79,
+          "strikeRate": 154.65,
+          "highestScore": "81*",
+          "fifties": 6,
+          "hundreds": 0,
+          "fours": 47,
+          "sixes": 24
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 57,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 16,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 37,
+        "stumpings": 1,
+        "runOuts": 5
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2023\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/dhruv-jurel.jpg",
+    "imageSource": "CC BY-SA 4.0",
+    "imageAttribution": "JaumeBG"
+  },
+  "shimron-hetmyer": {
+    "uniquePlayerId": "espn-670025",
+    "cricsheetId": "48a1d7b7",
+    "cricinfoId": "670025",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/670025.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Shimron_Hetmyer",
+    "dateOfBirth": "1996-12-26",
+    "age": 28,
+    "iplDebutSeason": 2019,
+    "previousFranchises": [
+      "Royal Challengers Bangalore",
+      "Delhi Capitals",
+      "Rajasthan Royals"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 94,
+          "innings": 85,
+          "runs": 1566,
+          "average": 27.47,
+          "strikeRate": 149.29,
+          "highestScore": "75",
+          "fifties": 5,
+          "hundreds": 0,
+          "fours": 99,
+          "sixes": 96
+        },
+        "previousSeason": {
+          "matches": 8,
+          "innings": 7,
+          "runs": 78,
+          "average": 13.0,
+          "strikeRate": 113.04,
+          "highestScore": "22",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 5,
+          "sixes": 3
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 94,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 8,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 50,
+        "stumpings": 0,
+        "runOuts": 5
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2019\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/shimron-hetmyer.jpg",
+    "imageSource": "CC BY 3.0",
+    "imageAttribution": "CRICKETNEXT"
+  },
+  "sandeep-sharma": {
+    "uniquePlayerId": "espn-438362",
+    "cricsheetId": "ce820073",
+    "cricinfoId": "438362",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/438362.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Sandeep_Sharma",
+    "dateOfBirth": "1993-05-18",
+    "age": 31,
+    "iplDebutSeason": 2013,
+    "previousFranchises": [
+      "Kings XI Punjab",
+      "Sunrisers Hyderabad",
+      "Punjab Kings",
+      "Rajasthan Royals"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 142,
+          "innings": 26,
+          "runs": 60,
+          "average": 10.0,
+          "strikeRate": 80.0,
+          "highestScore": "9",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 4,
+          "sixes": 0
+        },
+        "previousSeason": {
+          "matches": 6,
+          "innings": 0,
+          "runs": 0,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 0,
+          "sixes": 0
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 142,
+          "overs": 527.1,
+          "wickets": 151,
+          "average": 28.52,
+          "economy": 8.17,
+          "strikeRate": 20.95,
+          "bestFigures": "5/18"
+        },
+        "previousSeason": {
+          "matches": 6,
+          "overs": 19.4,
+          "wickets": 5,
+          "average": 44.8,
+          "economy": 11.39,
+          "strikeRate": 23.6,
+          "bestFigures": "2/26"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 25,
+        "stumpings": 0,
+        "runOuts": 5
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2013\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "rajat-patidar": {
+    "uniquePlayerId": "espn-823703",
+    "cricsheetId": "c740ea83",
+    "cricinfoId": "823703",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/823703.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Rajat_Patidar",
+    "dateOfBirth": "1993-06-01",
+    "age": 31,
+    "iplDebutSeason": 2021,
+    "previousFranchises": [
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 57,
+          "innings": 52,
+          "runs": 1612,
+          "average": 33.58,
+          "strikeRate": 164.49,
+          "highestScore": "112*",
+          "fifties": 14,
+          "hundreds": 1,
+          "fours": 106,
+          "sixes": 110
+        },
+        "previousSeason": {
+          "matches": 15,
+          "innings": 14,
+          "runs": 501,
+          "average": 41.75,
+          "strikeRate": 192.69,
+          "highestScore": "93*",
+          "fifties": 5,
+          "hundreds": 0,
+          "fours": 30,
+          "sixes": 42
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 57,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "previousSeason": {
+          "matches": 15,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 20,
+        "stumpings": 0,
+        "runOuts": 0
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2021\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "yash-dayal": {
+    "uniquePlayerId": "espn-1159720",
+    "cricsheetId": "7210d461",
+    "cricinfoId": "1159720",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1159720.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Yash_Dayal",
+    "dateOfBirth": "1997-12-13",
+    "age": 27,
+    "iplDebutSeason": 2022,
+    "previousFranchises": [
+      "Gujarat Titans",
+      "Royal Challengers Bengaluru"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 43,
+          "innings": 4,
+          "runs": 4,
+          "average": 1.33,
+          "strikeRate": 44.44,
+          "highestScore": "3",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 0,
+          "sixes": 0
+        },
+        "previousSeason": {
+          "matches": 15,
+          "innings": 3,
+          "runs": 4,
+          "average": 2.0,
+          "strikeRate": 50.0,
+          "highestScore": "3",
+          "fifties": 0,
+          "hundreds": 0,
+          "fours": 0,
+          "sixes": 0
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 43,
+          "overs": 145.1,
+          "wickets": 41,
+          "average": 33.9,
+          "economy": 9.58,
+          "strikeRate": 21.24,
+          "bestFigures": "3/20"
+        },
+        "previousSeason": {
+          "matches": 15,
+          "overs": 49.0,
+          "wickets": 13,
+          "average": 36.15,
+          "economy": 9.59,
+          "strikeRate": 22.62,
+          "bestFigures": "2/18"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 8,
+        "stumpings": 0,
+        "runOuts": 2
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2022\u20132025) | Latest Season: IPL 2025",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "",
+    "imageSource": "UNAVAILABLE",
+    "imageAttribution": ""
+  },
+  "abhishek-sharma": {
+    "uniquePlayerId": "espn-1070183",
+    "cricsheetId": "f29185a1",
+    "cricinfoId": "1070183",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1070183.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Abhishek_Sharma",
+    "dateOfBirth": "2000-09-04",
+    "age": 24,
+    "iplDebutSeason": 2018,
+    "previousFranchises": [
+      "Delhi Daredevils",
+      "Sunrisers Hyderabad"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 92,
+          "innings": 89,
+          "runs": 2379,
+          "average": 29.37,
+          "strikeRate": 171.27,
+          "highestScore": "141",
+          "fifties": 13,
+          "hundreds": 2,
+          "fours": 224,
+          "sixes": 144
+        },
+        "previousSeason": {
+          "matches": 15,
+          "innings": 15,
+          "runs": 563,
+          "average": 40.21,
+          "strikeRate": 204.73,
+          "highestScore": "135*",
+          "fifties": 4,
+          "hundreds": 1,
+          "fours": 50,
+          "sixes": 43
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 92,
+          "overs": 60.5,
+          "wickets": 11,
+          "average": 50.0,
+          "economy": 9.04,
+          "strikeRate": 33.18,
+          "bestFigures": "2/4"
+        },
+        "previousSeason": {
+          "matches": 15,
+          "overs": 4.5,
+          "wickets": 0,
+          "average": null,
+          "economy": 10.14,
+          "strikeRate": null,
+          "bestFigures": null
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 35,
+        "stumpings": 0,
+        "runOuts": 1
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2018\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/abhishek-sharma.jpg",
+    "imageSource": "CC BY-SA 4.0",
+    "imageAttribution": "\u0623\u0645\u064a\u0646 \u0639\u0644\u0648\u0627\u0646"
+  },
+  "nitish-kumar-reddy": {
+    "uniquePlayerId": "espn-1175496",
+    "cricsheetId": "aad0c365",
+    "cricinfoId": "1175496",
+    "espncricinfoUrl": "https://www.espncricinfo.com/ci/content/player/1175496.html",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Nitish_Kumar_Reddy",
+    "dateOfBirth": "2003-05-26",
+    "age": 21,
+    "iplDebutSeason": 2023,
+    "previousFranchises": [
+      "Sunrisers Hyderabad"
+    ],
+    "stats": {
+      "batting": {
+        "overall": {
+          "matches": 42,
+          "innings": 35,
+          "runs": 787,
+          "average": 29.15,
+          "strikeRate": 145.47,
+          "highestScore": "76*",
+          "fifties": 3,
+          "hundreds": 0,
+          "fours": 50,
+          "sixes": 46
+        },
+        "previousSeason": {
+          "matches": 14,
+          "innings": 13,
+          "runs": 302,
+          "average": 30.2,
+          "strikeRate": 171.59,
+          "highestScore": "56",
+          "fifties": 1,
+          "hundreds": 0,
+          "fours": 19,
+          "sixes": 21
+        },
+        "recentForm": {
+          "matches": null,
+          "innings": null,
+          "runs": null,
+          "average": null,
+          "strikeRate": null,
+          "highestScore": null,
+          "fifties": null,
+          "hundreds": null,
+          "fours": null,
+          "sixes": null
+        }
+      },
+      "bowling": {
+        "overall": {
+          "matches": 42,
+          "overs": 54.1,
+          "wickets": 13,
+          "average": 44.38,
+          "economy": 10.65,
+          "strikeRate": 25.0,
+          "bestFigures": "2/17"
+        },
+        "previousSeason": {
+          "matches": 14,
+          "overs": 31.0,
+          "wickets": 8,
+          "average": 40.38,
+          "economy": 10.42,
+          "strikeRate": 23.25,
+          "bestFigures": "2/17"
+        },
+        "recentForm": {
+          "matches": null,
+          "overs": null,
+          "wickets": null,
+          "average": null,
+          "economy": null,
+          "strikeRate": null,
+          "bestFigures": null
+        }
+      },
+      "fielding": {
+        "catches": 23,
+        "stumpings": 0,
+        "runOuts": 2
+      },
+      "source": "Cricsheet IPL Ball-by-Ball (ODbL, 2008\u20132026) & Wikidata/ESPNcricinfo Register",
+      "seasonContext": "IPL Career (2023\u20132026) | Latest Season: IPL 2026",
+      "lastUpdated": "2026-12-16T12:13:40Z"
+    },
+    "imageUrl": "/players/nitish-kumar-reddy.jpg",
+    "imageSource": "CC0",
+    "imageAttribution": "WikiWanderer261"
+  }
+}

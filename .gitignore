@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment variables
+.env
+.env.local
+server/.env
+client/.env
+
+# Builds & outputs
+client/dist/
+dist/
+coverage/
+playwright-report/
+test-results/
+
+# OS & Editor
+.DS_Store
+*.log

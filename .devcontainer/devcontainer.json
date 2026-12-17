@@ -1,0 +1,17 @@
+{
+  "name": "IPL Auction Arena",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-20-bullseye",
+  "forwardPorts": [5001, 5173],
+  "portsAttributes": {
+    "5001": {
+      "label": "IPL Auction Arena (App & API)",
+      "onAutoForward": "openBrowser"
+    },
+    "5173": {
+      "label": "Vite Dev Server",
+      "onAutoForward": "notify"
+    }
+  },
+  "postCreateCommand": "npm run setup && npm run build",
+  "postStartCommand": "echo 'Ready! Run `npm start` for full app on port 5001, or `npm run dev` for HMR.'"
+}

@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: ipl-auction-arena
+    runtime: node
+    plan: free
+    buildCommand: npm run setup && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: USE_IN_MEMORY_DB
+        value: "true"

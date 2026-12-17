@@ -1,0 +1,26 @@
+{
+  "name": "ipl-auction-arena",
+  "version": "0.1.0",
+  "private": true,
+  "description": "IPL Auction Arena — Full-stack 3D broadcast cricket auction simulation game",
+  "scripts": {
+    "setup": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n API,WEB -c blue,magenta \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "export:static": "node server/src/seeds/exportStaticData.js",
+    "start": "npm --prefix server run start",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server test && npm --prefix client test",
+    "test:server": "npm --prefix server test",
+    "test:client": "npm --prefix client test",
+    "lint": "npm --prefix client run lint"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
