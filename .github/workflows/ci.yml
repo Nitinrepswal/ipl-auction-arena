@@ -2,9 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [main, master, ipl-auction-game, ipl-auction-arena]
+    branches: [main, master, ipl, ipl-auction-game, ipl-auction-arena]
   pull_request:
-    branches: [main, master, ipl-auction-game, ipl-auction-arena]
+    branches: [main, master, ipl, ipl-auction-game, ipl-auction-arena]
 
 jobs:
   verify:

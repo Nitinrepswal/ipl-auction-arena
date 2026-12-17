@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [main, master, ipl-auction-game, ipl-auction-arena]
+    branches: [main, master, ipl, ipl-auction-game, ipl-auction-arena]
   workflow_dispatch:
 
 permissions:
