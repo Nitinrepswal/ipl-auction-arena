@@ -1,4 +1,5 @@
 import { BrowserRouter, HashRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { AppErrorBoundary } from './components/AppErrorBoundary.jsx';
 import { AuctionSetupProvider } from './context/AuctionSetupContext.jsx';
 import { AuctionHistoryPage } from './pages/AuctionHistoryPage.jsx';
 import { AuctionResultsPage } from './pages/AuctionResultsPage.jsx';
@@ -41,10 +42,12 @@ export function AppShell() {
 export default function App() {
   const Router = useHashRouter ? HashRouter : BrowserRouter;
   return (
-    <AuctionSetupProvider>
-      <Router>
-        <AppShell />
-      </Router>
-    </AuctionSetupProvider>
+    <AppErrorBoundary>
+      <AuctionSetupProvider>
+        <Router>
+          <AppShell />
+        </Router>
+      </AuctionSetupProvider>
+    </AppErrorBoundary>
   );
 }

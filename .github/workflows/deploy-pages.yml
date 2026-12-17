@@ -29,6 +29,11 @@ jobs:
       - name: Install client dependencies
         run: npm --prefix client ci || npm --prefix client install
 
+      - name: Lint and run client tests
+        run: |
+          npm --prefix client run lint
+          npm --prefix client test
+
       - name: Setup GitHub Pages
         id: pages
         uses: actions/configure-pages@v5
@@ -41,6 +46,7 @@ jobs:
           npm run export:static
           npm --prefix client run build
           cp client/dist/index.html client/dist/404.html
+          touch client/dist/.nojekyll
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3

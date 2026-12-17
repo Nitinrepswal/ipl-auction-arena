@@ -7,10 +7,13 @@ import {
 
 const API_BASE = import.meta.env.VITE_API_BASE_URL || '/api/v1';
 const IS_VITEST = import.meta.env.MODE === 'test';
+const HAS_EXPLICIT_REMOTE_API = Boolean(import.meta.env.VITE_API_BASE_URL);
 const FORCE_STATIC_ENGINE =
   !IS_VITEST &&
   (import.meta.env.VITE_STATIC_MODE === 'true' ||
-    (typeof window !== 'undefined' && window.location.hostname.endsWith('.github.io')));
+    (!HAS_EXPLICIT_REMOTE_API &&
+      typeof window !== 'undefined' &&
+      window.location.hostname.endsWith('.github.io')));
 
 let backendAvailablePromise = null;
 

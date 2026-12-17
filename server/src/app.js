@@ -19,7 +19,11 @@ const clientIndexHtml = path.join(clientDistDir, 'index.html');
 
 function isAllowedOrigin(origin) {
   if (!origin) return true;
-  if (origin === env.clientUrl) return true;
+  const configuredOrigins = String(env.clientUrl || '')
+    .split(',')
+    .map((item) => item.trim())
+    .filter(Boolean);
+  if (configuredOrigins.includes(origin)) return true;
   if (/^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin)) return true;
   if (/^https:\/\/[a-z0-9-]+\.app\.github\.dev$/i.test(origin)) return true;
   return false;

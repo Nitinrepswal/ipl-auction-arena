@@ -668,8 +668,12 @@ export const browserAuctionEngine = {
       list = list.filter((p) => p.basePrice === bp);
     }
     if (params.auctionSet) {
-      const s = String(params.auctionSet).toUpperCase();
-      list = list.filter((p) => String(p.auctionSet || '').toUpperCase() === s);
+      const s = String(params.auctionSet).toUpperCase().trim();
+      list = list.filter(
+        (p) =>
+          String(p.auctionSetCode || '').toUpperCase() === s ||
+          String(p.auctionSet || '').toUpperCase() === s
+      );
     }
     if (params.search && String(params.search).trim()) {
       const q = String(params.search).trim().toLowerCase();
@@ -677,6 +681,8 @@ export const browserAuctionEngine = {
         (p) =>
           p.name.toLowerCase().includes(q) ||
           (p.country || '').toLowerCase().includes(q) ||
+          (p.auctionSetCode || '').toLowerCase().includes(q) ||
+          (p.previous2026Team || '').toLowerCase().includes(q) ||
           (p.currentFranchiseCode || '').toLowerCase().includes(q)
       );
     }
@@ -684,15 +690,36 @@ export const browserAuctionEngine = {
     const sortBy = params.sortBy || 'setOrder';
     list = [...list].sort((a, b) => {
       if (sortBy === 'rating' || sortBy === 'overall') {
-        return (b.ratings?.overall || 0) - (a.ratings?.overall || 0);
+        return (
+          (b.ratings?.overall || 0) - (a.ratings?.overall || 0) ||
+          (b.basePrice || 0) - (a.basePrice || 0) ||
+          a.name.localeCompare(b.name)
+        );
       }
-      if (sortBy === 'basePrice') {
-        return (b.basePrice || 0) - (a.basePrice || 0);
+      if (sortBy === 'priceDesc' || sortBy === 'basePrice') {
+        return (
+          (b.basePrice || 0) - (a.basePrice || 0) ||
+          (b.ratings?.overall || 0) - (a.ratings?.overall || 0) ||
+          a.name.localeCompare(b.name)
+        );
+      }
+      if (sortBy === 'priceAsc') {
+        return (
+          (a.basePrice || 0) - (b.basePrice || 0) ||
+          (a.auctionSetNo || 999) - (b.auctionSetNo || 999) ||
+          (a.listSrNo || 9999) - (b.listSrNo || 9999) ||
+          a.name.localeCompare(b.name)
+        );
       }
       if (sortBy === 'name') {
         return a.name.localeCompare(b.name);
       }
-      return (a.auctionSetOrder || 999) - (b.auctionSetOrder || 999);
+      return (
+        (a.auctionSetNo || a.auctionSetOrder || 999) - (b.auctionSetNo || b.auctionSetOrder || 999) ||
+        (a.listSrNo || 9999) - (b.listSrNo || 9999) ||
+        (b.ratings?.overall || 0) - (a.ratings?.overall || 0) ||
+        a.name.localeCompare(b.name)
+      );
     });
 
     const page = Math.max(1, Number(params.page) || 1);
